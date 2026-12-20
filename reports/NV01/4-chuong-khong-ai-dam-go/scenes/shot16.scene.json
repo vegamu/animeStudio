@@ -1,0 +1,104 @@
+{
+ "$schema": "../../../../schemas/scene.schema.json",
+ "format": "toon-scene",
+ "version": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 5,
+ "background": "#10161D",
+ "characters": {
+  "pip": "../characters/pip.toon.json"
+ },
+ "world": {
+  "gravity": [
+   0,
+   2200
+  ],
+  "ground": 1400,
+  "walls": true
+ },
+ "layers": [
+  {
+   "id": "bg",
+   "parallax": 0.35,
+   "z": -100,
+   "art": "<defs><linearGradient id=\"sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16202B\"/><stop offset=\"0.6\" stop-color=\"#24313E\"/><stop offset=\"1\" stop-color=\"#10161D\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#F5D98B\" stop-opacity=\"0.85\"/><stop offset=\"1\" stop-color=\"#F5D98B\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\"><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0.55\"/></radialGradient></defs><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#sky)\"/><circle cx=\"850\" cy=\"430\" r=\"70\" fill=\"#E8E2D0\" fill-opacity=\"0.9\"/><circle cx=\"820\" cy=\"415\" r=\"62\" fill=\"#24313E\"/><ellipse cx=\"430\" cy=\"560\" rx=\"350\" ry=\"46\" fill=\"#DCE6EC\" fill-opacity=\"0.16\"/><ellipse cx=\"800\" cy=\"700\" rx=\"380\" ry=\"46\" fill=\"#DCE6EC\" fill-opacity=\"0.16\"/><ellipse cx=\"450\" cy=\"1180\" rx=\"450\" ry=\"46\" fill=\"#DCE6EC\" fill-opacity=\"0.16\"/><g transform=\"translate(700 1400) scale(1.15)\">\n    <path d=\"M-40 0 Q-70 -300 -150 -470 L-95 -500 Q-30 -330 10 -180 Q60 -380 170 -500 L215 -460 Q90 -300 55 0Z\" fill=\"#332416\"/>\n    <circle cx=\"-140\" cy=\"-560\" r=\"190\" fill=\"#22392C\"/><circle cx=\"60\" cy=\"-650\" r=\"230\" fill=\"#2A4636\"/><circle cx=\"230\" cy=\"-540\" r=\"160\" fill=\"#22392C\"/>\n    <path d=\"M-60 -300 q-8 190 6 300 M90 -340 q10 200 -4 340\" stroke=\"#4A5A3A\" stroke-width=\"10\" fill=\"none\"/>\n    </g><rect x=\"-400\" y=\"1400\" width=\"1880\" height=\"920\" fill=\"#1E2A24\"/><rect x=\"-400\" y=\"1400\" width=\"1880\" height=\"14\" fill=\"#31473A\"/><g transform=\"translate(300 1280) scale(1.0)\"><ellipse cx=\"0\" cy=\"-60\" rx=\"170\" ry=\"170\" fill=\"url(#glow)\"/>\n    <path d=\"M0 -130 q34 56 0 96 q-34-40 0-96Z\" fill=\"#F2B84B\"/><path d=\"M0 -92 q16 30 0 54 q-16-24 0-54Z\" fill=\"#F7E3A1\"/>\n    <path d=\"M-70 -20 q70 30 140 0 l-18 32 h-104Z\" fill=\"#4A3520\"/><rect x=\"-10\" y=\"12\" width=\"20\" height=\"70\" fill=\"#332416\"/></g><rect x=\"-400\" y=\"1440\" width=\"1880\" height=\"880\" fill=\"#0A0F14\" fill-opacity=\"0.72\"/><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#vig)\"/>"
+  },
+  {
+   "id": "props",
+   "parallax": 1.0,
+   "z": 5,
+   "art": ""
+  },
+  {
+   "id": "overlay",
+   "parallax": 0,
+   "z": 100,
+   "art": "<rect x=\"60\" y=\"52\" width=\"960\" height=\"216\" rx=\"10\" fill=\"#0C1218\" fill-opacity=\"0.8\"/><rect x=\"60\" y=\"52\" width=\"960\" height=\"6\" fill=\"#A63A2E\"/><text x=\"540\" y=\"185\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"64\" fill=\"#E8E2D0\" text-anchor=\"middle\">Bà Cả bịt miệng Tí</text>"
+  }
+ ],
+ "actors": [
+  {
+   "id": "ba",
+   "character": "pip",
+   "x": 400,
+   "y": 1400,
+   "scale": 1.45,
+   "flip": false,
+   "seed": "ba",
+   "palette": {
+    "dress": "#3A2E3E",
+    "dressShade": "#2A2130",
+    "skin": "#C9A37E",
+    "skinShade": "#A37F5C",
+    "outline": "#17121C",
+    "leaf": "#E8E2D0",
+    "leafShade": "#C9C2AE",
+    "button": "#A63A2E",
+    "shoe": "#17121C"
+   }
+  },
+  {
+   "id": "ti",
+   "character": "pip",
+   "x": 680,
+   "y": 1400,
+   "scale": 1.05,
+   "flip": true,
+   "seed": "ti",
+   "palette": {
+    "dress": "#7A4A2A",
+    "dressShade": "#5A3520",
+    "skin": "#D9B08C",
+    "skinShade": "#B98F68",
+    "outline": "#2A1C12",
+    "leaf": "#332416",
+    "leafShade": "#211710",
+    "button": "#C9A84C",
+    "shoe": "#211710"
+   }
+  }
+ ],
+ "props": [],
+ "script": [
+  {
+   "at": 0,
+   "actor": "ba",
+   "action": "play",
+   "clip": "idle",
+   "loop": true,
+   "layer": -1,
+   "fadeIn": 0
+  },
+  {
+   "at": 0,
+   "actor": "ti",
+   "action": "play",
+   "clip": "idle",
+   "loop": true,
+   "layer": -1,
+   "fadeIn": 0
+  }
+ ]
+}

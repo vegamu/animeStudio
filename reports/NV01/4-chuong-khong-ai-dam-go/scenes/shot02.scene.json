@@ -1,0 +1,75 @@
+{
+ "$schema": "../../../../schemas/scene.schema.json",
+ "format": "toon-scene",
+ "version": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 5,
+ "background": "#10161D",
+ "characters": {
+  "pip": "../characters/pip.toon.json"
+ },
+ "world": {
+  "gravity": [
+   0,
+   2200
+  ],
+  "ground": 1400,
+  "walls": true
+ },
+ "layers": [
+  {
+   "id": "bg",
+   "parallax": 0.35,
+   "z": -100,
+   "art": "<defs><linearGradient id=\"sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16202B\"/><stop offset=\"0.6\" stop-color=\"#24313E\"/><stop offset=\"1\" stop-color=\"#10161D\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#F5D98B\" stop-opacity=\"0.85\"/><stop offset=\"1\" stop-color=\"#F5D98B\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\"><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0.55\"/></radialGradient></defs><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#sky)\"/><circle cx=\"850\" cy=\"430\" r=\"70\" fill=\"#E8E2D0\" fill-opacity=\"0.9\"/><circle cx=\"820\" cy=\"415\" r=\"62\" fill=\"#24313E\"/><ellipse cx=\"430\" cy=\"560\" rx=\"350\" ry=\"46\" fill=\"#DCE6EC\" fill-opacity=\"0.16\"/><ellipse cx=\"800\" cy=\"700\" rx=\"380\" ry=\"46\" fill=\"#DCE6EC\" fill-opacity=\"0.16\"/><ellipse cx=\"450\" cy=\"1180\" rx=\"450\" ry=\"46\" fill=\"#DCE6EC\" fill-opacity=\"0.16\"/><g transform=\"translate(540 1400) scale(1.0)\">\n    <path d=\"M-460 -560 Q0 -700 460 -560 L400 -470 Q0 -560 -400 -470Z\" fill=\"#2A1C12\"/>\n    <path d=\"M-400 -470 Q0 -560 400 -470 L360 -430 Q0 -505 -360 -430Z\" fill=\"#A63A2E\"/>\n    <rect x=\"-360\" y=\"-430\" width=\"720\" height=\"430\" fill=\"#3A2A1A\"/>\n    <rect x=\"-300\" y=\"-390\" width=\"600\" height=\"390\" fill=\"#241811\"/>\n    <rect x=\"-330\" y=\"-430\" width=\"46\" height=\"430\" fill=\"#5A3A22\"/><rect x=\"284\" y=\"-430\" width=\"46\" height=\"430\" fill=\"#5A3A22\"/>\n    <rect x=\"-23\" y=\"-430\" width=\"46\" height=\"430\" fill=\"#4A3020\"/>\n    <ellipse cx=\"0\" cy=\"-210\" rx=\"280\" ry=\"200\" fill=\"url(#glow)\" fill-opacity=\"0.6\"/>\n    <rect x=\"-150\" y=\"-400\" width=\"300\" height=\"70\" fill=\"#17100B\"/><text x=\"0\" y=\"-352\" font-family=\"serif\" font-size=\"44\" fill=\"#C9A84C\" text-anchor=\"middle\">ĐÌNH LÀNG HẠ</text>\n    </g><rect x=\"-400\" y=\"1400\" width=\"1880\" height=\"920\" fill=\"#1E2A24\"/><rect x=\"-400\" y=\"1400\" width=\"1880\" height=\"14\" fill=\"#31473A\"/><g transform=\"translate(110 1400)\"><circle cx=\"0\" cy=\"-300\" r=\"42\" fill=\"#10161D\"/><path d=\"M-52 0 Q-46 -260 0 -264 Q46 -260 52 0Z\" fill=\"#10161D\"/><ellipse cx=\"30\" cy=\"8\" rx=\"90\" ry=\"14\" fill=\"#000\" fill-opacity=\"0.35\"/></g><g transform=\"translate(232 1400)\"><circle cx=\"0\" cy=\"-263\" r=\"42\" fill=\"#10161D\"/><path d=\"M-52 0 Q-46 -223 0 -227 Q46 -223 52 0Z\" fill=\"#10161D\"/><ellipse cx=\"30\" cy=\"8\" rx=\"90\" ry=\"14\" fill=\"#000\" fill-opacity=\"0.35\"/></g><g transform=\"translate(354 1400)\"><circle cx=\"0\" cy=\"-286\" r=\"42\" fill=\"#10161D\"/><path d=\"M-52 0 Q-46 -246 0 -250 Q46 -246 52 0Z\" fill=\"#10161D\"/><ellipse cx=\"30\" cy=\"8\" rx=\"90\" ry=\"14\" fill=\"#000\" fill-opacity=\"0.35\"/></g><g transform=\"translate(476 1400)\"><circle cx=\"0\" cy=\"-249\" r=\"42\" fill=\"#10161D\"/><path d=\"M-52 0 Q-46 -209 0 -213 Q46 -209 52 0Z\" fill=\"#10161D\"/><ellipse cx=\"30\" cy=\"8\" rx=\"90\" ry=\"14\" fill=\"#000\" fill-opacity=\"0.35\"/></g><g transform=\"translate(598 1400)\"><circle cx=\"0\" cy=\"-272\" r=\"42\" fill=\"#10161D\"/><path d=\"M-52 0 Q-46 -232 0 -236 Q46 -232 52 0Z\" fill=\"#10161D\"/><ellipse cx=\"30\" cy=\"8\" rx=\"90\" ry=\"14\" fill=\"#000\" fill-opacity=\"0.35\"/></g><g transform=\"translate(720 1400)\"><circle cx=\"0\" cy=\"-295\" r=\"42\" fill=\"#10161D\"/><path d=\"M-52 0 Q-46 -255 0 -259 Q46 -255 52 0Z\" fill=\"#10161D\"/><ellipse cx=\"30\" cy=\"8\" rx=\"90\" ry=\"14\" fill=\"#000\" fill-opacity=\"0.35\"/></g><g transform=\"translate(842 1400)\"><circle cx=\"0\" cy=\"-258\" r=\"42\" fill=\"#10161D\"/><path d=\"M-52 0 Q-46 -218 0 -222 Q46 -218 52 0Z\" fill=\"#10161D\"/><ellipse cx=\"30\" cy=\"8\" rx=\"90\" ry=\"14\" fill=\"#000\" fill-opacity=\"0.35\"/></g><g transform=\"translate(964 1400)\"><circle cx=\"0\" cy=\"-281\" r=\"42\" fill=\"#10161D\"/><path d=\"M-52 0 Q-46 -241 0 -245 Q46 -241 52 0Z\" fill=\"#10161D\"/><ellipse cx=\"30\" cy=\"8\" rx=\"90\" ry=\"14\" fill=\"#000\" fill-opacity=\"0.35\"/></g><g transform=\"translate(880 1080)\"><ellipse cx=\"0\" cy=\"0\" rx=\"150\" ry=\"110\" fill=\"#4A3520\"/><ellipse cx=\"0\" cy=\"-18\" rx=\"110\" ry=\"76\" fill=\"#5A3A22\"/>\n    <circle cx=\"0\" cy=\"-18\" r=\"34\" fill=\"#17100B\"/><rect x=\"90\" y=\"-190\" width=\"26\" height=\"200\" rx=\"12\" fill=\"#8A6D3B\" transform=\"rotate(28 100 -90)\"/>\n    <path d=\"M-190 -120 a220 220 0 0 1 90-90 M190 -120 a220 220 0 0 0-90-90\" stroke=\"#F2B84B\" stroke-width=\"10\" fill=\"none\" stroke-opacity=\"0.8\"/></g><g transform=\"translate(220 1260) scale(1.0)\"><ellipse cx=\"0\" cy=\"-60\" rx=\"170\" ry=\"170\" fill=\"url(#glow)\"/>\n    <path d=\"M0 -130 q34 56 0 96 q-34-40 0-96Z\" fill=\"#F2B84B\"/><path d=\"M0 -92 q16 30 0 54 q-16-24 0-54Z\" fill=\"#F7E3A1\"/>\n    <path d=\"M-70 -20 q70 30 140 0 l-18 32 h-104Z\" fill=\"#4A3520\"/><rect x=\"-10\" y=\"12\" width=\"20\" height=\"70\" fill=\"#332416\"/></g><rect x=\"-400\" y=\"1440\" width=\"1880\" height=\"880\" fill=\"#0A0F14\" fill-opacity=\"0.72\"/><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#vig)\"/>"
+  },
+  {
+   "id": "props",
+   "parallax": 1.0,
+   "z": 5,
+   "art": "<g transform=\"translate(760 700) scale(0.95)\"><path d=\"M-190 -40 a190 190 0 0 1 380 0\" stroke=\"#C9A84C\" stroke-width=\"6\" fill=\"none\" stroke-opacity=\"0.55\"/><path d=\"M-245 -40 a245 245 0 0 1 490 0\" stroke=\"#C9A84C\" stroke-width=\"6\" fill=\"none\" stroke-opacity=\"0.37000000000000005\"/><path d=\"M-300 -40 a300 300 0 0 1 600 0\" stroke=\"#C9A84C\" stroke-width=\"6\" fill=\"none\" stroke-opacity=\"0.19000000000000006\"/><rect x=\"-300\" y=\"-330\" width=\"600\" height=\"42\" rx=\"10\" fill=\"#3A2616\"/><rect x=\"-26\" y=\"-330\" width=\"52\" height=\"90\" fill=\"#241811\"/><path d=\"M-150 150 Q-165 -60 -95 -170 Q-40 -245 0 -245 Q40 -245 95 -170 Q165 -60 150 150 Q75 185 0 185 Q-75 185 -150 150Z\" fill=\"#6A5630\"/><path d=\"M-150 150 Q-165 -60 -95 -170 Q-40 -245 0 -245 L0 185 Q-75 185 -150 150Z\" fill=\"#8A743F\"/><rect x=\"-158\" y=\"118\" width=\"316\" height=\"34\" rx=\"14\" fill=\"#4A3A20\"/><circle cx=\"0\" cy=\"-20\" r=\"34\" fill=\"#4A3A20\"/><circle cx=\"0\" cy=\"-20\" r=\"20\" fill=\"#8A743F\"/><path d=\"M0 185 L0 430\" stroke=\"#8A6D3B\" stroke-width=\"10\"/><circle cx=\"0\" cy=\"445\" r=\"16\" fill=\"#5A3A22\"/></g><g transform=\"translate(250 1250)\"><ellipse cx=\"0\" cy=\"-58\" rx=\"16\" ry=\"34\" fill=\"#F5D98B\"/><circle cx=\"0\" cy=\"-58\" r=\"70\" fill=\"#F5D98B\" fill-opacity=\"0.18\"/><path d=\"M-42 0 h84 l-16 26 h-52Z\" fill=\"#2A1C12\"/><rect x=\"-6\" y=\"26\" width=\"12\" height=\"90\" fill=\"#2A1C12\"/></g>"
+  },
+  {
+   "id": "overlay",
+   "parallax": 0,
+   "z": 100,
+   "art": "<rect x=\"60\" y=\"52\" width=\"960\" height=\"216\" rx=\"10\" fill=\"#0C1218\" fill-opacity=\"0.8\"/><rect x=\"60\" y=\"52\" width=\"960\" height=\"6\" fill=\"#A63A2E\"/><text x=\"540\" y=\"185\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"64\" fill=\"#E8E2D0\" text-anchor=\"middle\">Không ai dám gõ sau giờ Hợi</text>"
+  }
+ ],
+ "actors": [
+  {
+   "id": "bacmo",
+   "character": "pip",
+   "x": 430,
+   "y": 1400,
+   "scale": 1.3,
+   "flip": false,
+   "seed": "bacmo",
+   "palette": {
+    "dress": "#4A3A26",
+    "dressShade": "#33281A",
+    "skin": "#D9B08C",
+    "skinShade": "#B98F68",
+    "outline": "#211710",
+    "leaf": "#5A3A22",
+    "leafShade": "#3A2616",
+    "button": "#F2B84B",
+    "shoe": "#211710"
+   }
+  }
+ ],
+ "props": [],
+ "script": [
+  {
+   "at": 0,
+   "actor": "bacmo",
+   "action": "play",
+   "clip": "idle",
+   "loop": true,
+   "layer": -1,
+   "fadeIn": 0
+  }
+ ]
+}

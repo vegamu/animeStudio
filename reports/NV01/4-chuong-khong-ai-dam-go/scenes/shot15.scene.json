@@ -1,0 +1,75 @@
+{
+ "$schema": "../../../../schemas/scene.schema.json",
+ "format": "toon-scene",
+ "version": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 5,
+ "background": "#10161D",
+ "characters": {
+  "pip": "../characters/pip.toon.json"
+ },
+ "world": {
+  "gravity": [
+   0,
+   2200
+  ],
+  "ground": 1400,
+  "walls": true
+ },
+ "layers": [
+  {
+   "id": "bg",
+   "parallax": 0.35,
+   "z": -100,
+   "art": "<defs><linearGradient id=\"sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16202B\"/><stop offset=\"0.6\" stop-color=\"#24313E\"/><stop offset=\"1\" stop-color=\"#10161D\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#F5D98B\" stop-opacity=\"0.85\"/><stop offset=\"1\" stop-color=\"#F5D98B\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\"><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0.55\"/></radialGradient></defs><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#sky)\"/><circle cx=\"850\" cy=\"430\" r=\"70\" fill=\"#E8E2D0\" fill-opacity=\"0.9\"/><circle cx=\"820\" cy=\"415\" r=\"62\" fill=\"#24313E\"/><ellipse cx=\"430\" cy=\"560\" rx=\"350\" ry=\"46\" fill=\"#DCE6EC\" fill-opacity=\"0.16\"/><ellipse cx=\"800\" cy=\"700\" rx=\"380\" ry=\"46\" fill=\"#DCE6EC\" fill-opacity=\"0.16\"/><ellipse cx=\"450\" cy=\"1180\" rx=\"450\" ry=\"46\" fill=\"#DCE6EC\" fill-opacity=\"0.16\"/><path d=\"M-100 1400 Q540 1180 1180 1400 L1180 1480 Q540 1280 -100 1480Z\" fill=\"#4A3520\"/><rect x=\"40\" y=\"1394\" width=\"20\" height=\"120\" fill=\"#332416\"/><rect x=\"165\" y=\"1378\" width=\"20\" height=\"120\" fill=\"#332416\"/><rect x=\"290\" y=\"1362\" width=\"20\" height=\"120\" fill=\"#332416\"/><rect x=\"415\" y=\"1346\" width=\"20\" height=\"120\" fill=\"#332416\"/><rect x=\"540\" y=\"1330\" width=\"20\" height=\"120\" fill=\"#332416\"/><rect x=\"665\" y=\"1346\" width=\"20\" height=\"120\" fill=\"#332416\"/><rect x=\"790\" y=\"1362\" width=\"20\" height=\"120\" fill=\"#332416\"/><rect x=\"915\" y=\"1378\" width=\"20\" height=\"120\" fill=\"#332416\"/><rect x=\"1040\" y=\"1394\" width=\"20\" height=\"120\" fill=\"#332416\"/><path d=\"M-100 1330 Q540 1130 1180 1330\" stroke=\"#5A3A22\" stroke-width=\"22\" fill=\"none\"/><rect x=\"-400\" y=\"1480\" width=\"1880\" height=\"840\" fill=\"#16242E\"/><path d=\"M0 1560 q180-30 360 0 t360 0 t360 0\" stroke=\"#DCE6EC\" stroke-width=\"8\" fill=\"none\" stroke-opacity=\"0.35\"/><g transform=\"translate(820 1420)\"><ellipse cx=\"0\" cy=\"-60\" rx=\"300\" ry=\"80\" fill=\"#3A4752\"/>\n    <ellipse cx=\"0\" cy=\"-78\" rx=\"255\" ry=\"58\" fill=\"#16202B\"/><ellipse cx=\"0\" cy=\"-82\" rx=\"200\" ry=\"40\" fill=\"#24313E\"/>\n    <path d=\"M-300 -60 L-270 0 L270 0 L300 -60Z\" fill=\"#2E3B46\"/>\n    <rect x=\"-320\" y=\"-430\" width=\"34\" height=\"380\" fill=\"#4A3520\"/><rect x=\"286\" y=\"-430\" width=\"34\" height=\"380\" fill=\"#4A3520\"/>\n    <path d=\"M-390 -430 Q0 -540 390 -430 L340 -380 Q0 -460 -340 -380Z\" fill=\"#2A1C12\"/>\n    <rect x=\"-6\" y=\"-380\" width=\"12\" height=\"230\" fill=\"#8A6D3B\"/></g><path d=\"M-60 1420 Q-82 900 -104 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M-104 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M28 1420 Q28 900 28 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M28 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M116 1420 Q138 900 160 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M160 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M204 1420 Q182 900 160 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M160 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M292 1420 Q292 900 292 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M292 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M380 1420 Q402 900 424 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M424 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M468 1420 Q446 900 424 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M424 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M556 1420 Q556 900 556 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M556 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M644 1420 Q666 900 688 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M688 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M732 1420 Q710 900 688 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M688 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M820 1420 Q820 900 820 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M820 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M908 1420 Q930 900 952 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M952 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M996 1420 Q974 900 952 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M952 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M1084 1420 Q1084 900 1084 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M1084 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><rect x=\"-400\" y=\"1440\" width=\"1880\" height=\"880\" fill=\"#0A0F14\" fill-opacity=\"0.72\"/><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#vig)\"/>"
+  },
+  {
+   "id": "props",
+   "parallax": 1.0,
+   "z": 5,
+   "art": "<g transform=\"translate(880 1400) scale(0.95)\"><ellipse cx=\"0\" cy=\"8\" rx=\"120\" ry=\"18\" fill=\"#000\" fill-opacity=\"0.35\"/><path d=\"M-95 0 Q-85 -330 -40 -470 Q0 -540 40 -470 Q85 -330 95 0Z\" fill=\"#0C0F13\"/><ellipse cx=\"0\" cy=\"-465\" rx=\"52\" ry=\"66\" fill=\"#05070A\"/></g>"
+  },
+  {
+   "id": "overlay",
+   "parallax": 0,
+   "z": 100,
+   "art": "<rect x=\"60\" y=\"52\" width=\"960\" height=\"216\" rx=\"10\" fill=\"#0C1218\" fill-opacity=\"0.8\"/><rect x=\"60\" y=\"52\" width=\"960\" height=\"6\" fill=\"#A63A2E\"/><text x=\"540\" y=\"185\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"64\" fill=\"#E8E2D0\" text-anchor=\"middle\">Tí suýt đáp</text>"
+  }
+ ],
+ "actors": [
+  {
+   "id": "ti",
+   "character": "pip",
+   "x": 540,
+   "y": 1400,
+   "scale": 1.3,
+   "flip": false,
+   "seed": "ti",
+   "palette": {
+    "dress": "#7A4A2A",
+    "dressShade": "#5A3520",
+    "skin": "#D9B08C",
+    "skinShade": "#B98F68",
+    "outline": "#2A1C12",
+    "leaf": "#332416",
+    "leafShade": "#211710",
+    "button": "#C9A84C",
+    "shoe": "#211710"
+   }
+  }
+ ],
+ "props": [],
+ "script": [
+  {
+   "at": 0,
+   "actor": "ti",
+   "action": "play",
+   "clip": "idle",
+   "loop": true,
+   "layer": -1,
+   "fadeIn": 0
+  }
+ ]
+}
