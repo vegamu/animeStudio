@@ -1,0 +1,121 @@
+{
+ "$schema": "../../../../schemas/scene.schema.json",
+ "format": "toon-scene",
+ "version": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 10,
+ "background": "#10161D",
+ "characters": {
+  "pip": "../characters/pip.toon.json"
+ },
+ "world": {
+  "gravity": [
+   0,
+   2200
+  ],
+  "ground": 1400,
+  "walls": true
+ },
+ "layers": [
+  {
+   "id": "bg",
+   "parallax": 0.35,
+   "z": -100,
+   "art": "<defs><linearGradient id=\"sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16202B\"/><stop offset=\"0.6\" stop-color=\"#24313E\"/><stop offset=\"1\" stop-color=\"#10161D\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#F5D98B\" stop-opacity=\"0.85\"/><stop offset=\"1\" stop-color=\"#F5D98B\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\"><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0.55\"/></radialGradient></defs><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#sky)\"/><circle cx=\"850\" cy=\"430\" r=\"70\" fill=\"#E8E2D0\" fill-opacity=\"0.9\"/><circle cx=\"820\" cy=\"415\" r=\"62\" fill=\"#24313E\"/><ellipse cx=\"430\" cy=\"560\" rx=\"350\" ry=\"46\" fill=\"#DCE6EC\" fill-opacity=\"0.16\"/><ellipse cx=\"800\" cy=\"700\" rx=\"380\" ry=\"46\" fill=\"#DCE6EC\" fill-opacity=\"0.16\"/><ellipse cx=\"450\" cy=\"1180\" rx=\"450\" ry=\"46\" fill=\"#DCE6EC\" fill-opacity=\"0.16\"/><path d=\"M-60 1420 Q-82 900 -104 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M-104 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M28 1420 Q28 900 28 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M28 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M116 1420 Q138 900 160 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M160 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M204 1420 Q182 900 160 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M160 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M292 1420 Q292 900 292 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M292 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M380 1420 Q402 900 424 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M424 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M468 1420 Q446 900 424 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M424 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M556 1420 Q556 900 556 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M556 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M644 1420 Q666 900 688 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M688 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M732 1420 Q710 900 688 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M688 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M820 1420 Q820 900 820 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M820 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M908 1420 Q930 900 952 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M952 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M996 1420 Q974 900 952 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M952 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><path d=\"M1084 1420 Q1084 900 1084 380\" stroke=\"#2A4636\" stroke-width=\"30\" fill=\"none\"/><path d=\"M1084 380 q90-70 170-40 q-80 60-170 40Z\" fill=\"#31473A\"/><rect x=\"-400\" y=\"1400\" width=\"1880\" height=\"920\" fill=\"#1E2A24\"/><rect x=\"-400\" y=\"1400\" width=\"1880\" height=\"14\" fill=\"#31473A\"/><g transform=\"translate(300 1280) scale(0.9)\"><ellipse cx=\"0\" cy=\"-60\" rx=\"170\" ry=\"170\" fill=\"url(#glow)\"/>\n    <path d=\"M0 -130 q34 56 0 96 q-34-40 0-96Z\" fill=\"#F2B84B\"/><path d=\"M0 -92 q16 30 0 54 q-16-24 0-54Z\" fill=\"#F7E3A1\"/>\n    <path d=\"M-70 -20 q70 30 140 0 l-18 32 h-104Z\" fill=\"#4A3520\"/><rect x=\"-10\" y=\"12\" width=\"20\" height=\"70\" fill=\"#332416\"/></g><rect x=\"-400\" y=\"1440\" width=\"1880\" height=\"880\" fill=\"#0A0F14\" fill-opacity=\"0.72\"/><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#vig)\"/>"
+  },
+  {
+   "id": "overlay",
+   "parallax": 0,
+   "z": 100,
+   "art": "<rect x=\"60\" y=\"52\" width=\"960\" height=\"216\" rx=\"10\" fill=\"#0C1218\" fill-opacity=\"0.8\"/><rect x=\"60\" y=\"52\" width=\"960\" height=\"6\" fill=\"#A63A2E\"/><text x=\"540\" y=\"175\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"58\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">“TA ĐẾN GIỮ CHỖ”</text>"
+  }
+ ],
+ "actors": [
+  {
+   "id": "thua",
+   "character": "pip",
+   "x": 680,
+   "y": 1280,
+   "scale": 1.5,
+   "flip": false,
+   "seed": "thua",
+   "palette": {
+    "dress": "#3A2A1A",
+    "dressShade": "#241811",
+    "skin": "#8A7358",
+    "skinShade": "#6A563F",
+    "outline": "#120C08",
+    "leaf": "#241811",
+    "leafShade": "#120C08",
+    "button": "#5A4A32",
+    "shoe": "#120C08"
+   }
+  },
+  {
+   "id": "ti",
+   "character": "pip",
+   "x": 340,
+   "y": 1400,
+   "scale": 1.05,
+   "flip": false,
+   "seed": "ti",
+   "palette": {
+    "dress": "#7A4A2A",
+    "dressShade": "#5A3520",
+    "skin": "#D9B08C",
+    "skinShade": "#B98F68",
+    "outline": "#2A1C12",
+    "leaf": "#332416",
+    "leafShade": "#211710",
+    "button": "#C9A84C",
+    "shoe": "#211710"
+   }
+  }
+ ],
+ "props": [
+  {
+   "id": "hood",
+   "x": 680,
+   "y": 840,
+   "z": 40,
+   "art": "<g><path d=\"M-110 110 Q-120 -110 0 -140 Q120 -110 110 110 Q50 70 0 72 Q-50 70 -110 110Z\" fill=\"#241811\"/><ellipse cx=\"0\" cy=\"-5\" rx=\"72\" ry=\"88\" fill=\"#0A0705\"/></g>"
+  },
+  {
+   "id": "hat340",
+   "x": 340,
+   "y": 1040,
+   "z": 30,
+   "art": "<g><path d=\"M-82 28 q82-68 164 0 l-14 34 h-136Z\" fill=\"#332416\"/></g>"
+  }
+ ],
+ "script": [
+  {
+   "at": 0,
+   "actor": "thua",
+   "action": "play",
+   "clip": "idle",
+   "loop": true,
+   "layer": -1,
+   "fadeIn": 0
+  },
+  {
+   "at": 0,
+   "actor": "ti",
+   "action": "play",
+   "clip": "idle",
+   "loop": true,
+   "layer": -1,
+   "fadeIn": 0
+  },
+  {
+   "at": 0.5,
+   "actor": "ti",
+   "action": "pose",
+   "control": "emotion",
+   "value": "surprised",
+   "duration": 0.4
+  }
+ ]
+}

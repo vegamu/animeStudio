@@ -1,0 +1,120 @@
+{
+ "$schema": "../../../../schemas/scene.schema.json",
+ "format": "toon-scene",
+ "version": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 8,
+ "background": "#10161D",
+ "characters": {
+  "pip": "../characters/pip.toon.json"
+ },
+ "world": {
+  "gravity": [
+   0,
+   2200
+  ],
+  "ground": 1400,
+  "walls": true
+ },
+ "layers": [
+  {
+   "id": "bg",
+   "parallax": 0.35,
+   "z": -100,
+   "art": "<defs><linearGradient id=\"sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16202B\"/><stop offset=\"0.6\" stop-color=\"#24313E\"/><stop offset=\"1\" stop-color=\"#10161D\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#F5D98B\" stop-opacity=\"0.85\"/><stop offset=\"1\" stop-color=\"#F5D98B\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\"><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0.55\"/></radialGradient></defs><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"#8FB6C9\"/><circle cx=\"840\" cy=\"450\" r=\"80\" fill=\"#F7E3A1\"/><g transform=\"translate(540 1400)\"><path d=\"M-430 -520 Q0 -650 430 -520 L370 -440 Q0 -540 -370 -440Z\" fill=\"#2A1C12\"/>\n    <rect x=\"-340\" y=\"-440\" width=\"680\" height=\"440\" fill=\"#3A2A1A\"/><rect x=\"-90\" y=\"-330\" width=\"180\" height=\"330\" fill=\"#17100B\"/>\n    <rect x=\"-280\" y=\"-360\" width=\"130\" height=\"160\" fill=\"#F2B84B\" fill-opacity=\"0.85\"/><rect x=\"150\" y=\"-360\" width=\"130\" height=\"160\" fill=\"#241811\"/>\n    <ellipse cx=\"-215\" cy=\"-280\" rx=\"200\" ry=\"160\" fill=\"url(#glow)\" fill-opacity=\"0.7\"/></g><rect x=\"-400\" y=\"1400\" width=\"1880\" height=\"920\" fill=\"#3E5A44\"/><rect x=\"-400\" y=\"1400\" width=\"1880\" height=\"14\" fill=\"#31473A\"/><g transform=\"translate(900 1400) scale(0.7)\">\n    <path d=\"M-40 0 Q-70 -300 -150 -470 L-95 -500 Q-30 -330 10 -180 Q60 -380 170 -500 L215 -460 Q90 -300 55 0Z\" fill=\"#332416\"/>\n    <circle cx=\"-140\" cy=\"-560\" r=\"190\" fill=\"#22392C\"/><circle cx=\"60\" cy=\"-650\" r=\"230\" fill=\"#2A4636\"/><circle cx=\"230\" cy=\"-540\" r=\"160\" fill=\"#22392C\"/>\n    <path d=\"M-60 -300 q-8 190 6 300 M90 -340 q10 200 -4 340\" stroke=\"#4A5A3A\" stroke-width=\"10\" fill=\"none\"/>\n    </g><rect x=\"-400\" y=\"1440\" width=\"1880\" height=\"880\" fill=\"#0A0F14\" fill-opacity=\"0.72\"/><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#vig)\"/>"
+  },
+  {
+   "id": "overlay",
+   "parallax": 0,
+   "z": 100,
+   "art": "<rect x=\"60\" y=\"52\" width=\"960\" height=\"216\" rx=\"10\" fill=\"#0C1218\" fill-opacity=\"0.8\"/><rect x=\"60\" y=\"52\" width=\"960\" height=\"6\" fill=\"#A63A2E\"/><text x=\"540\" y=\"175\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"58\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">BÁC MÕ QUA KHỎI</text>"
+  }
+ ],
+ "actors": [
+  {
+   "id": "bacmo",
+   "character": "pip",
+   "x": 480,
+   "y": 1400,
+   "scale": 1.35,
+   "flip": false,
+   "seed": "bacmo",
+   "palette": {
+    "dress": "#4A3A26",
+    "dressShade": "#33281A",
+    "skin": "#D9B08C",
+    "skinShade": "#B98F68",
+    "outline": "#211710",
+    "leaf": "#5A3A22",
+    "leafShade": "#3A2616",
+    "button": "#F2B84B",
+    "shoe": "#211710"
+   }
+  },
+  {
+   "id": "ti",
+   "character": "pip",
+   "x": 720,
+   "y": 1400,
+   "scale": 1.05,
+   "flip": true,
+   "seed": "ti",
+   "palette": {
+    "dress": "#7A4A2A",
+    "dressShade": "#5A3520",
+    "skin": "#D9B08C",
+    "skinShade": "#B98F68",
+    "outline": "#2A1C12",
+    "leaf": "#332416",
+    "leafShade": "#211710",
+    "button": "#C9A84C",
+    "shoe": "#211710"
+   }
+  }
+ ],
+ "props": [
+  {
+   "id": "hat480",
+   "x": 480,
+   "y": 940,
+   "z": 30,
+   "art": "<g><path d=\"M-82 28 q82-68 164 0 l-14 34 h-136Z\" fill=\"#141A20\"/></g>"
+  },
+  {
+   "id": "hat720",
+   "x": 720,
+   "y": 1040,
+   "z": 30,
+   "art": "<g><path d=\"M-82 28 q82-68 164 0 l-14 34 h-136Z\" fill=\"#332416\"/></g>"
+  }
+ ],
+ "script": [
+  {
+   "at": 0,
+   "actor": "bacmo",
+   "action": "play",
+   "clip": "idle",
+   "loop": true,
+   "layer": -1,
+   "fadeIn": 0
+  },
+  {
+   "at": 0,
+   "actor": "ti",
+   "action": "play",
+   "clip": "idle",
+   "loop": true,
+   "layer": -1,
+   "fadeIn": 0
+  },
+  {
+   "at": 0.3,
+   "actor": "bacmo",
+   "action": "play",
+   "clip": "wave",
+   "duration": 2.5
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "$schema": "../../../schemas/sequence.schema.json",
+ "format": "toon-sequence",
+ "version": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "scenes": {
+  "s01": "scenes/shot01.scene.json",
+  "s02": "scenes/shot02.scene.json",
+  "s03": "scenes/shot03.scene.json",
+  "s04": "scenes/shot04.scene.json",
+  "s05": "scenes/shot05.scene.json",
+  "s06": "scenes/shot06.scene.json",
+  "s07": "scenes/shot07.scene.json",
+  "s08": "scenes/shot08.scene.json",
+  "s09": "scenes/shot09.scene.json",
+  "s10": "scenes/shot10.scene.json",
+  "s11": "scenes/shot11.scene.json",
+  "s12": "scenes/shot12.scene.json",
+  "s13": "scenes/shot13.scene.json",
+  "s14": "scenes/shot14.scene.json",
+  "s15": "scenes/shot15.scene.json",
+  "s16": "scenes/shot16.scene.json"
+ },
+ "shots": [
+  {
+   "scene": "s01",
+   "duration": 5,
+   "transition": {
+    "type": "cut",
+    "duration": 0
+   }
+  },
+  {
+   "scene": "s02",
+   "duration": 9,
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.35
+   }
+  },
+  {
+   "scene": "s03",
+   "duration": 10,
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.35
+   }
+  },
+  {
+   "scene": "s04",
+   "duration": 10,
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.35
+   }
+  },
+  {
+   "scene": "s05",
+   "duration": 8,
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.35
+   }
+  },
+  {
+   "scene": "s06",
+   "duration": 12,
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.35
+   }
+  },
+  {
+   "scene": "s07",
+   "duration": 10,
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.35
+   }
+  },
+  {
+   "scene": "s08",
+   "duration": 10,
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.35
+   }
+  },
+  {
+   "scene": "s09",
+   "duration": 10,
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.35
+   }
+  },
+  {
+   "scene": "s10",
+   "duration": 10,
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.35
+   }
+  },
+  {
+   "scene": "s11",
+   "duration": 10,
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.35
+   }
+  },
+  {
+   "scene": "s12",
+   "duration": 8,
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.35
+   }
+  },
+  {
+   "scene": "s13",
+   "duration": 8,
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.35
+   }
+  },
+  {
+   "scene": "s14",
+   "duration": 10,
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.35
+   }
+  },
+  {
+   "scene": "s15",
+   "duration": 10,
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.35
+   }
+  },
+  {
+   "scene": "s16",
+   "duration": 10,
+   "transition": {
+    "type": "crossfade",
+    "duration": 0.35
+   }
+  }
+ ]
+}

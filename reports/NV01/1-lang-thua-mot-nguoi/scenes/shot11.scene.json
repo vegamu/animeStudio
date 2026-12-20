@@ -1,0 +1,77 @@
+{
+ "$schema": "../../../../schemas/scene.schema.json",
+ "format": "toon-scene",
+ "version": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 10,
+ "background": "#10161D",
+ "characters": {
+  "pip": "../characters/pip.toon.json"
+ },
+ "world": {
+  "gravity": [
+   0,
+   2200
+  ],
+  "ground": 1400,
+  "walls": true
+ },
+ "layers": [
+  {
+   "id": "bg",
+   "parallax": 0.35,
+   "z": -100,
+   "art": "<defs><linearGradient id=\"sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16202B\"/><stop offset=\"0.6\" stop-color=\"#24313E\"/><stop offset=\"1\" stop-color=\"#10161D\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#F5D98B\" stop-opacity=\"0.85\"/><stop offset=\"1\" stop-color=\"#F5D98B\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\"><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0.55\"/></radialGradient></defs><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#sky)\"/><circle cx=\"850\" cy=\"430\" r=\"70\" fill=\"#E8E2D0\" fill-opacity=\"0.9\"/><circle cx=\"820\" cy=\"415\" r=\"62\" fill=\"#24313E\"/><ellipse cx=\"430\" cy=\"560\" rx=\"350\" ry=\"46\" fill=\"#DCE6EC\" fill-opacity=\"0.16\"/><ellipse cx=\"800\" cy=\"700\" rx=\"380\" ry=\"46\" fill=\"#DCE6EC\" fill-opacity=\"0.16\"/><ellipse cx=\"450\" cy=\"1180\" rx=\"450\" ry=\"46\" fill=\"#DCE6EC\" fill-opacity=\"0.16\"/><g transform=\"translate(300 1400)\"><path d=\"M-430 -520 Q0 -650 430 -520 L370 -440 Q0 -540 -370 -440Z\" fill=\"#2A1C12\"/>\n    <rect x=\"-340\" y=\"-440\" width=\"680\" height=\"440\" fill=\"#3A2A1A\"/><rect x=\"-90\" y=\"-330\" width=\"180\" height=\"330\" fill=\"#17100B\"/>\n    <rect x=\"-280\" y=\"-360\" width=\"130\" height=\"160\" fill=\"#F2B84B\" fill-opacity=\"0.85\"/><rect x=\"150\" y=\"-360\" width=\"130\" height=\"160\" fill=\"#241811\"/>\n    <ellipse cx=\"-215\" cy=\"-280\" rx=\"200\" ry=\"160\" fill=\"url(#glow)\" fill-opacity=\"0.7\"/></g><g transform=\"translate(760 1400)\"><rect x=\"-360\" y=\"-620\" width=\"52\" height=\"620\" fill=\"#332416\"/><rect x=\"308\" y=\"-620\" width=\"52\" height=\"620\" fill=\"#332416\"/>\n    <path d=\"M-460 -620 Q0 -740 460 -620 L410 -550 Q0 -640 -410 -550Z\" fill=\"#2A1C12\"/>\n    <rect x=\"-300\" y=\"-500\" width=\"600\" height=\"500\" fill=\"#10161D\" fill-opacity=\"0.55\"/></g><rect x=\"-400\" y=\"1400\" width=\"1880\" height=\"920\" fill=\"#1E2A24\"/><rect x=\"-400\" y=\"1400\" width=\"1880\" height=\"14\" fill=\"#31473A\"/><rect x=\"-400\" y=\"1440\" width=\"1880\" height=\"880\" fill=\"#0A0F14\" fill-opacity=\"0.72\"/><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#vig)\"/>"
+  },
+  {
+   "id": "overlay",
+   "parallax": 0,
+   "z": 100,
+   "art": "<rect x=\"60\" y=\"52\" width=\"960\" height=\"216\" rx=\"10\" fill=\"#0C1218\" fill-opacity=\"0.8\"/><rect x=\"60\" y=\"52\" width=\"960\" height=\"6\" fill=\"#A63A2E\"/><text x=\"540\" y=\"175\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"58\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">CANH TƯ</text>"
+  }
+ ],
+ "actors": [
+  {
+   "id": "thua",
+   "character": "pip",
+   "x": 760,
+   "y": 1290,
+   "scale": 1.45,
+   "flip": false,
+   "seed": "thua",
+   "palette": {
+    "dress": "#3A2A1A",
+    "dressShade": "#241811",
+    "skin": "#8A7358",
+    "skinShade": "#6A563F",
+    "outline": "#120C08",
+    "leaf": "#241811",
+    "leafShade": "#120C08",
+    "button": "#5A4A32",
+    "shoe": "#120C08"
+   }
+  }
+ ],
+ "props": [
+  {
+   "id": "hood",
+   "x": 760,
+   "y": 870,
+   "z": 40,
+   "art": "<g><path d=\"M-110 110 Q-120 -110 0 -140 Q120 -110 110 110 Q50 70 0 72 Q-50 70 -110 110Z\" fill=\"#241811\"/><ellipse cx=\"0\" cy=\"-5\" rx=\"72\" ry=\"88\" fill=\"#0A0705\"/></g>"
+  }
+ ],
+ "script": [
+  {
+   "at": 0,
+   "actor": "thua",
+   "action": "play",
+   "clip": "idle",
+   "loop": true,
+   "layer": -1,
+   "fadeIn": 0
+  }
+ ]
+}

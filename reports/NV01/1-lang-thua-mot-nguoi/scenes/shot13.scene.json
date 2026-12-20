@@ -1,0 +1,77 @@
+{
+ "$schema": "../../../../schemas/scene.schema.json",
+ "format": "toon-scene",
+ "version": 1,
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 8,
+ "background": "#10161D",
+ "characters": {
+  "pip": "../characters/pip.toon.json"
+ },
+ "world": {
+  "gravity": [
+   0,
+   2200
+  ],
+  "ground": 1400,
+  "walls": true
+ },
+ "layers": [
+  {
+   "id": "bg",
+   "parallax": 0.35,
+   "z": -100,
+   "art": "<defs><linearGradient id=\"sky\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#16202B\"/><stop offset=\"0.6\" stop-color=\"#24313E\"/><stop offset=\"1\" stop-color=\"#10161D\"/></linearGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#F5D98B\" stop-opacity=\"0.85\"/><stop offset=\"1\" stop-color=\"#F5D98B\" stop-opacity=\"0\"/></radialGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\"><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0.55\"/></radialGradient></defs><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"#8FB6C9\"/><circle cx=\"840\" cy=\"450\" r=\"80\" fill=\"#F7E3A1\"/><g transform=\"translate(540 1400) scale(0.85)\">\n    <path d=\"M-460 -560 Q0 -700 460 -560 L400 -470 Q0 -560 -400 -470Z\" fill=\"#2A1C12\"/>\n    <path d=\"M-400 -470 Q0 -560 400 -470 L360 -430 Q0 -505 -360 -430Z\" fill=\"#A63A2E\"/>\n    <rect x=\"-360\" y=\"-430\" width=\"720\" height=\"430\" fill=\"#3A2A1A\"/>\n    <rect x=\"-300\" y=\"-390\" width=\"600\" height=\"390\" fill=\"#241811\"/>\n    <rect x=\"-330\" y=\"-430\" width=\"46\" height=\"430\" fill=\"#5A3A22\"/><rect x=\"284\" y=\"-430\" width=\"46\" height=\"430\" fill=\"#5A3A22\"/>\n    <rect x=\"-23\" y=\"-430\" width=\"46\" height=\"430\" fill=\"#4A3020\"/>\n    <ellipse cx=\"0\" cy=\"-210\" rx=\"280\" ry=\"200\" fill=\"url(#glow)\" fill-opacity=\"0.6\"/>\n    <rect x=\"-150\" y=\"-400\" width=\"300\" height=\"70\" fill=\"#17100B\"/><text x=\"0\" y=\"-352\" font-family=\"serif\" font-size=\"44\" fill=\"#C9A84C\" text-anchor=\"middle\">ĐÌNH LÀNG HẠ</text>\n    </g><rect x=\"-400\" y=\"1400\" width=\"1880\" height=\"920\" fill=\"#3E5A44\"/><rect x=\"-400\" y=\"1400\" width=\"1880\" height=\"14\" fill=\"#31473A\"/><g transform=\"translate(540 1080)\"><rect x=\"-360\" y=\"-300\" width=\"720\" height=\"600\" rx=\"18\" fill=\"#E8DCC0\"/>\n    <rect x=\"-360\" y=\"-300\" width=\"720\" height=\"600\" rx=\"18\" fill=\"none\" stroke=\"#8A6D3B\" stroke-width=\"10\"/>\n    <line x1=\"0\" y1=\"-300\" x2=\"0\" y2=\"300\" stroke=\"#B8A67E\" stroke-width=\"6\"/>\n    <line x1=\"-300\" y1=\"-220\" x2=\"-300\" y2=\"200\" stroke=\"#5A4A32\" stroke-width=\"5\" stroke-opacity=\"0.6\"/><line x1=\"-230\" y1=\"-220\" x2=\"-230\" y2=\"200\" stroke=\"#5A4A32\" stroke-width=\"5\" stroke-opacity=\"0.6\"/><line x1=\"-160\" y1=\"-220\" x2=\"-160\" y2=\"200\" stroke=\"#5A4A32\" stroke-width=\"5\" stroke-opacity=\"0.6\"/><line x1=\"-90\" y1=\"-220\" x2=\"-90\" y2=\"200\" stroke=\"#5A4A32\" stroke-width=\"5\" stroke-opacity=\"0.6\"/>\n    <line x1=\"80\" y1=\"-220\" x2=\"80\" y2=\"200\" stroke=\"#5A4A32\" stroke-width=\"5\" stroke-opacity=\"0.6\"/><line x1=\"150\" y1=\"-220\" x2=\"150\" y2=\"200\" stroke=\"#5A4A32\" stroke-width=\"5\" stroke-opacity=\"0.6\"/><line x1=\"220\" y1=\"-220\" x2=\"220\" y2=\"200\" stroke=\"#5A4A32\" stroke-width=\"5\" stroke-opacity=\"0.6\"/><line x1=\"290\" y1=\"-220\" x2=\"290\" y2=\"200\" stroke=\"#5A4A32\" stroke-width=\"5\" stroke-opacity=\"0.6\"/>\n    <text x=\"-150\" y=\"90\" font-family=\"serif\" font-size=\"230\" font-weight=\"800\" fill=\"#A63A2E\" text-anchor=\"middle\">109</text>\n    <text x=\"0\" y=\"-330\" font-family=\"serif\" font-size=\"46\" fill=\"#EDE6D6\" text-anchor=\"middle\">SỔ LÀNG</text></g><rect x=\"-400\" y=\"1440\" width=\"1880\" height=\"880\" fill=\"#0A0F14\" fill-opacity=\"0.72\"/><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#vig)\"/>"
+  },
+  {
+   "id": "overlay",
+   "parallax": 0,
+   "z": 100,
+   "art": "<rect x=\"60\" y=\"52\" width=\"960\" height=\"216\" rx=\"10\" fill=\"#0C1218\" fill-opacity=\"0.8\"/><rect x=\"60\" y=\"52\" width=\"960\" height=\"6\" fill=\"#A63A2E\"/><text x=\"540\" y=\"175\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"58\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">VẪN 109</text>"
+  }
+ ],
+ "actors": [
+  {
+   "id": "ongdo",
+   "character": "pip",
+   "x": 540,
+   "y": 1400,
+   "scale": 1.15,
+   "flip": false,
+   "seed": "ongdo",
+   "palette": {
+    "dress": "#232B33",
+    "dressShade": "#141A20",
+    "skin": "#C9A37E",
+    "skinShade": "#A37F5C",
+    "outline": "#0D1116",
+    "leaf": "#141A20",
+    "leafShade": "#0D1116",
+    "button": "#C9A84C",
+    "shoe": "#0D1116"
+   }
+  }
+ ],
+ "props": [
+  {
+   "id": "hat540",
+   "x": 540,
+   "y": 1010,
+   "z": 30,
+   "art": "<g><path d=\"M-82 28 q82-68 164 0 l-14 34 h-136Z\" fill=\"#141A20\"/><rect x=\"-118\" y=\"-36\" width=\"48\" height=\"78\" rx=\"20\" fill=\"#141A20\" transform=\"rotate(-17 -94 0)\"/><rect x=\"70\" y=\"-36\" width=\"48\" height=\"78\" rx=\"20\" fill=\"#141A20\" transform=\"rotate(17 94 0)\"/><circle cx=\"0\" cy=\"-24\" r=\"14\" fill=\"#C9A84C\"/></g>"
+  }
+ ],
+ "script": [
+  {
+   "at": 0,
+   "actor": "ongdo",
+   "action": "play",
+   "clip": "idle",
+   "loop": true,
+   "layer": -1,
+   "fadeIn": 0
+  }
+ ]
+}
