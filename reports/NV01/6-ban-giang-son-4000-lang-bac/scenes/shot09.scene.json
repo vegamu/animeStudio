@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../../schemas/scene.schema.json",
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 6,
+  "background": "#0C0F12",
+  "characters": {
+    "pip": "../characters/pip.toon.json"
+  },
+  "world": {
+    "gravity": [
+      0,
+      2200
+    ],
+    "ground": 1400,
+    "walls": true
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "parallax": 0.35,
+      "z": -100,
+      "art": "<defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#141A20\"/><stop offset=\"0.55\" stop-color=\"#232B33\"/><stop offset=\"1\" stop-color=\"#0C0F12\"/></linearGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\"><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0.55\"/></radialGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#F5E9C8\" stop-opacity=\"0.9\"/><stop offset=\"1\" stop-color=\"#F5E9C8\" stop-opacity=\"0\"/></radialGradient></defs><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#bg)\"/><rect x=\"120\" y=\"1360\" width=\"300\" height=\"34\" fill=\"#39434B\" stroke=\"#141A20\" stroke-width=\"5\"/><rect x=\"202\" y=\"1255\" width=\"300\" height=\"34\" fill=\"#39434B\" stroke=\"#141A20\" stroke-width=\"5\"/><rect x=\"284\" y=\"1150\" width=\"300\" height=\"34\" fill=\"#39434B\" stroke=\"#141A20\" stroke-width=\"5\"/><rect x=\"366\" y=\"1045\" width=\"300\" height=\"34\" fill=\"#39434B\" stroke=\"#141A20\" stroke-width=\"5\"/><rect x=\"448\" y=\"940\" width=\"300\" height=\"34\" fill=\"#39434B\" stroke=\"#141A20\" stroke-width=\"5\"/><rect x=\"530\" y=\"835\" width=\"300\" height=\"34\" fill=\"#39434B\" stroke=\"#141A20\" stroke-width=\"5\"/><rect x=\"612\" y=\"730\" width=\"300\" height=\"34\" fill=\"#39434B\" stroke=\"#141A20\" stroke-width=\"5\"/><rect x=\"694\" y=\"625\" width=\"300\" height=\"34\" fill=\"#39434B\" stroke=\"#141A20\" stroke-width=\"5\"/><rect x=\"776\" y=\"520\" width=\"300\" height=\"34\" fill=\"#39434B\" stroke=\"#141A20\" stroke-width=\"5\"/><path d=\"M180 1330 C420 1080 560 900 860 520\" stroke=\"#A63A2E\" stroke-width=\"13\" fill=\"none\"/><g transform=\"translate(300 1320) scale(0.62)\" fill=\"#0D1116\"><circle cx=\"0\" cy=\"-360\" r=\"82\"/><path d=\"M-95 -430 q95-70 190 0 l-16 42 h-158Z\"/><rect x=\"-150\" y=\"-492\" width=\"62\" height=\"95\" rx=\"24\" transform=\"rotate(-16 -119 -445)\"/><rect x=\"88\" y=\"-492\" width=\"62\" height=\"95\" rx=\"24\" transform=\"rotate(16 119 -445)\"/><path d=\"M-105 -275 q105-45 210 0 l62 275 h-334Z\"/></g><g transform=\"translate(520 1050) scale(0.72)\" fill=\"#0D1116\"><circle cx=\"0\" cy=\"-360\" r=\"82\"/><path d=\"M-95 -430 q95-70 190 0 l-16 42 h-158Z\"/><rect x=\"-150\" y=\"-492\" width=\"62\" height=\"95\" rx=\"24\" transform=\"rotate(-16 -119 -445)\"/><rect x=\"88\" y=\"-492\" width=\"62\" height=\"95\" rx=\"24\" transform=\"rotate(16 119 -445)\"/><path d=\"M-105 -275 q105-45 210 0 l62 275 h-334Z\"/></g><g transform=\"translate(720 800) scale(0.82)\" fill=\"#0D1116\"><circle cx=\"0\" cy=\"-360\" r=\"82\"/><path d=\"M-95 -430 q95-70 190 0 l-16 42 h-158Z\"/><rect x=\"-150\" y=\"-492\" width=\"62\" height=\"95\" rx=\"24\" transform=\"rotate(-16 -119 -445)\"/><rect x=\"88\" y=\"-492\" width=\"62\" height=\"95\" rx=\"24\" transform=\"rotate(16 119 -445)\"/><path d=\"M-105 -275 q105-45 210 0 l62 275 h-334Z\"/></g><g transform=\"translate(880 470)\"><path d=\"M-190 60 L0-130 L190 60Z\" fill=\"#4A2A20\"/><rect x=\"-150\" y=\"60\" width=\"300\" height=\"150\" fill=\"#2A1C14\"/><rect x=\"-38\" y=\"105\" width=\"76\" height=\"105\" fill=\"#C9A84C\" fill-opacity=\"0.85\"/></g><rect x=\"-400\" y=\"1440\" width=\"1880\" height=\"880\" fill=\"#0A0D10\" fill-opacity=\"0.72\"/><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#vig)\"/>"
+    },
+    {
+      "id": "overlay",
+      "parallax": 0,
+      "z": 100,
+      "art": "<rect x=\"60\" y=\"52\" width=\"960\" height=\"216\" rx=\"10\" fill=\"#0C0F12\" fill-opacity=\"0.78\"/><rect x=\"60\" y=\"52\" width=\"960\" height=\"6\" fill=\"#A63A2E\"/><text x=\"540\" y=\"134\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"50\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">TỪNG TẦNG QUYỀN LỰC</text><text x=\"540\" y=\"202\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"50\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">PHÍA SAU</text>"
+    }
+  ],
+  "actors": [],
+  "props": [],
+  "script": [
+    {
+      "at": 0,
+      "action": "camera",
+      "x": 540,
+      "y": 1060,
+      "zoom": 1.05,
+      "duration": 0
+    },
+    {
+      "at": 0.12,
+      "action": "camera",
+      "x": 540,
+      "y": 850,
+      "zoom": 1.0,
+      "duration": 5.75,
+      "ease": "easeInOut"
+    }
+  ]
+}

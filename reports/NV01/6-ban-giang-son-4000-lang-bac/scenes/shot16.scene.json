@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../../schemas/scene.schema.json",
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 5,
+  "background": "#0C0F12",
+  "characters": {
+    "pip": "../characters/pip.toon.json"
+  },
+  "world": {
+    "gravity": [
+      0,
+      2200
+    ],
+    "ground": 1400,
+    "walls": true
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "parallax": 0.35,
+      "z": -100,
+      "art": "<defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#141A20\"/><stop offset=\"0.55\" stop-color=\"#232B33\"/><stop offset=\"1\" stop-color=\"#0C0F12\"/></linearGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\"><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0.55\"/></radialGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#F5E9C8\" stop-opacity=\"0.9\"/><stop offset=\"1\" stop-color=\"#F5E9C8\" stop-opacity=\"0\"/></radialGradient></defs><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#bg)\"/><rect x=\"-100\" y=\"1260\" width=\"1280\" height=\"200\" fill=\"#241611\"/><g transform=\"translate(430 920) scale(0.88)\"><rect x=\"-230\" y=\"-320\" width=\"460\" height=\"640\" rx=\"16\" fill=\"#3A2A1C\" stroke=\"#17100A\" stroke-width=\"12\"/><rect x=\"-195\" y=\"-285\" width=\"390\" height=\"570\" fill=\"#E7DCC2\"/><rect x=\"-88\" y=\"-230\" width=\"176\" height=\"330\" fill=\"#A63A2E\"/><text x=\"0\" y=\"-120\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"46\" font-weight=\"800\" fill=\"#F2E8D2\" text-anchor=\"middle\" letter-spacing=\"1\">CƯƠNG</text><text x=\"0\" y=\"-40\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"46\" font-weight=\"800\" fill=\"#F2E8D2\" text-anchor=\"middle\" letter-spacing=\"1\">MỤC</text></g><g transform=\"translate(880 1160) scale(0.95)\"><ellipse cx=\"0\" cy=\"-70\" rx=\"190\" ry=\"190\" fill=\"url(#glow)\"/><path d=\"M0 -150 q42 70 0 118 q-42-48 0-118Z\" fill=\"#F2B84B\"/><path d=\"M0 -105 q20 38 0 66 q-20-28 0-66Z\" fill=\"#F7E3A1\"/><path d=\"M-95 0 q95 42 190 0 l-24 42 h-142Z\" fill=\"#4A3520\"/><rect x=\"-14\" y=\"40\" width=\"28\" height=\"95\" fill=\"#332416\"/><rect x=\"-72\" y=\"132\" width=\"144\" height=\"20\" rx=\"8\" fill=\"#332416\"/></g><rect x=\"-400\" y=\"1440\" width=\"1880\" height=\"880\" fill=\"#0A0D10\" fill-opacity=\"0.72\"/><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#vig)\"/>"
+    },
+    {
+      "id": "overlay",
+      "parallax": 0,
+      "z": 100,
+      "art": "<rect x=\"60\" y=\"52\" width=\"960\" height=\"216\" rx=\"10\" fill=\"#0C0F12\" fill-opacity=\"0.78\"/><rect x=\"60\" y=\"52\" width=\"960\" height=\"6\" fill=\"#A63A2E\"/><text x=\"540\" y=\"134\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"50\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">THEO BẠN,</text><text x=\"540\" y=\"202\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"50\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">AI ĐÁNG TRÁCH NHẤT?</text><text x=\"540\" y=\"1585\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"30\" font-weight=\"600\" fill=\"#B9AFA0\" text-anchor=\"middle\" letter-spacing=\"1\">Khâm định Việt sử thông giám cương mục · Quyển 34</text>"
+    }
+  ],
+  "actors": [],
+  "props": [],
+  "script": [
+    {
+      "at": 0,
+      "action": "camera",
+      "x": 540,
+      "y": 930,
+      "zoom": 1.14,
+      "duration": 0
+    },
+    {
+      "at": 0.12,
+      "action": "camera",
+      "x": 540,
+      "y": 970,
+      "zoom": 1.0,
+      "duration": 4.75,
+      "ease": "easeInOut"
+    }
+  ]
+}

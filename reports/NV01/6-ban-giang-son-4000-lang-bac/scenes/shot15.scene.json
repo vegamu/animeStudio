@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../../schemas/scene.schema.json",
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 4,
+  "background": "#0C0F12",
+  "characters": {
+    "pip": "../characters/pip.toon.json"
+  },
+  "world": {
+    "gravity": [
+      0,
+      2200
+    ],
+    "ground": 1400,
+    "walls": true
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "parallax": 0.35,
+      "z": -100,
+      "art": "<defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#141A20\"/><stop offset=\"0.55\" stop-color=\"#232B33\"/><stop offset=\"1\" stop-color=\"#0C0F12\"/></linearGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\"><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0.55\"/></radialGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#F5E9C8\" stop-opacity=\"0.9\"/><stop offset=\"1\" stop-color=\"#F5E9C8\" stop-opacity=\"0\"/></radialGradient></defs><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#bg)\"/><rect x=\"-100\" y=\"1240\" width=\"1280\" height=\"220\" fill=\"#2A2F36\"/><g transform=\"translate(540 1120) scale(0.82)\"><ellipse cx=\"0\" cy=\"0\" rx=\"330\" ry=\"210\" fill=\"url(#glow)\"/><path d=\"M-190 30 q190-190 380 0 q-55 105-190 105 q-135 0-190-105Z\" fill=\"#E3ECF2\" stroke=\"#8296A8\" stroke-width=\"10\"/><path d=\"M-120 -18 q120-82 240 0\" stroke=\"#fff\" stroke-width=\"16\" fill=\"none\" fill-opacity=\"0.8\" stroke-opacity=\"0.8\"/></g><g fill=\"#9AA3AB\" opacity=\"0.26\"><ellipse cx=\"470\" cy=\"760\" rx=\"90\" ry=\"170\"/><ellipse cx=\"600\" cy=\"650\" rx=\"75\" ry=\"200\"/><ellipse cx=\"540\" cy=\"500\" rx=\"60\" ry=\"170\"/></g><ellipse cx=\"540\" cy=\"1265\" rx=\"260\" ry=\"42\" fill=\"#0A0A0A\"/><rect x=\"-400\" y=\"1440\" width=\"1880\" height=\"880\" fill=\"#0A0D10\" fill-opacity=\"0.72\"/><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#vig)\"/>"
+    },
+    {
+      "id": "overlay",
+      "parallax": 0,
+      "z": 100,
+      "art": "<rect x=\"60\" y=\"52\" width=\"960\" height=\"216\" rx=\"10\" fill=\"#0C0F12\" fill-opacity=\"0.78\"/><rect x=\"60\" y=\"52\" width=\"960\" height=\"6\" fill=\"#A63A2E\"/>"
+    }
+  ],
+  "actors": [],
+  "props": [],
+  "script": [
+    {
+      "at": 0,
+      "action": "camera",
+      "x": 540,
+      "y": 960,
+      "zoom": 1.05,
+      "duration": 0
+    },
+    {
+      "at": 0.12,
+      "action": "camera",
+      "x": 540,
+      "y": 900,
+      "zoom": 1.0,
+      "duration": 3.75,
+      "ease": "easeInOut"
+    }
+  ]
+}

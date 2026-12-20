@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../../schemas/scene.schema.json",
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 6,
+  "background": "#0C0F12",
+  "characters": {
+    "pip": "../characters/pip.toon.json"
+  },
+  "world": {
+    "gravity": [
+      0,
+      2200
+    ],
+    "ground": 1400,
+    "walls": true
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "parallax": 0.35,
+      "z": -100,
+      "art": "<defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#141A20\"/><stop offset=\"0.55\" stop-color=\"#232B33\"/><stop offset=\"1\" stop-color=\"#0C0F12\"/></linearGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\"><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0.55\"/></radialGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#F5E9C8\" stop-opacity=\"0.9\"/><stop offset=\"1\" stop-color=\"#F5E9C8\" stop-opacity=\"0\"/></radialGradient></defs><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#bg)\"/><rect x=\"88\" y=\"300\" width=\"84\" height=\"1140\" fill=\"#24343E\"/><rect x=\"72\" y=\"300\" width=\"116\" height=\"42\" fill=\"#3A1E18\"/><rect x=\"72\" y=\"1380\" width=\"116\" height=\"60\" fill=\"#2A2A2A\"/><rect x=\"288\" y=\"300\" width=\"84\" height=\"1140\" fill=\"#24343E\"/><rect x=\"272\" y=\"300\" width=\"116\" height=\"42\" fill=\"#3A1E18\"/><rect x=\"272\" y=\"1380\" width=\"116\" height=\"60\" fill=\"#2A2A2A\"/><rect x=\"708\" y=\"300\" width=\"84\" height=\"1140\" fill=\"#24343E\"/><rect x=\"692\" y=\"300\" width=\"116\" height=\"42\" fill=\"#3A1E18\"/><rect x=\"692\" y=\"1380\" width=\"116\" height=\"60\" fill=\"#2A2A2A\"/><rect x=\"908\" y=\"300\" width=\"84\" height=\"1140\" fill=\"#24343E\"/><rect x=\"892\" y=\"300\" width=\"116\" height=\"42\" fill=\"#3A1E18\"/><rect x=\"892\" y=\"1380\" width=\"116\" height=\"60\" fill=\"#2A2A2A\"/><rect x=\"-100\" y=\"285\" width=\"1280\" height=\"58\" fill=\"#241611\"/><rect x=\"-100\" y=\"1400\" width=\"1280\" height=\"60\" fill=\"#17120E\"/><rect x=\"190\" y=\"1240\" width=\"700\" height=\"150\" fill=\"#241611\"/><rect x=\"760\" y=\"1150\" width=\"105\" height=\"95\" rx=\"12\" fill=\"#A98A4A\"/><rect x=\"795\" y=\"1095\" width=\"36\" height=\"60\" fill=\"#6E5626\"/><rect x=\"-400\" y=\"1440\" width=\"1880\" height=\"880\" fill=\"#0A0D10\" fill-opacity=\"0.72\"/><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#vig)\"/>"
+    },
+    {
+      "id": "overlay",
+      "parallax": 0,
+      "z": 100,
+      "art": "<rect x=\"60\" y=\"52\" width=\"960\" height=\"216\" rx=\"10\" fill=\"#0C0F12\" fill-opacity=\"0.78\"/><rect x=\"60\" y=\"52\" width=\"960\" height=\"6\" fill=\"#A63A2E\"/><text x=\"540\" y=\"134\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"50\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">Đốc trấn Lạng Sơn</text><text x=\"540\" y=\"202\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"50\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">Đinh Phụ Ích</text>"
+    }
+  ],
+  "actors": [
+    {
+      "id": "phuich",
+      "character": "pip",
+      "x": 430,
+      "y": 1400,
+      "scale": 1.8,
+      "flip": false,
+      "seed": "phuich",
+      "palette": {
+        "dress": "#1F3A4D",
+        "dressShade": "#142836",
+        "skin": "#D9B08C",
+        "skinShade": "#B98F68",
+        "outline": "#0E1E2A",
+        "leaf": "#0E1E2A",
+        "leafShade": "#0A1620",
+        "button": "#C9A84C",
+        "shoe": "#0A1620"
+      }
+    }
+  ],
+  "props": [
+    {
+      "id": "hat",
+      "x": 430,
+      "y": 815,
+      "z": 30,
+      "art": "<g><path d=\"M-82 28 q82-68 164 0 l-14 34 h-136Z\" fill=\"#141A20\"/><rect x=\"-112\" y=\"-34\" width=\"48\" height=\"76\" rx=\"20\" fill=\"#141A20\" transform=\"rotate(-17 -88 0)\"/><rect x=\"64\" y=\"-34\" width=\"48\" height=\"76\" rx=\"20\" fill=\"#141A20\" transform=\"rotate(17 88 0)\"/><circle cx=\"0\" cy=\"-22\" r=\"14\" fill=\"#C9A84C\"/></g>"
+    }
+  ],
+  "script": [
+    {
+      "at": 0,
+      "actor": "phuich",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "action": "camera",
+      "x": 540,
+      "y": 1080,
+      "zoom": 1.06,
+      "duration": 0
+    },
+    {
+      "at": 0.12,
+      "action": "camera",
+      "x": 540,
+      "y": 900,
+      "zoom": 1.0,
+      "duration": 5.75,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 0.4,
+      "actor": "phuich",
+      "action": "pose",
+      "control": "emotion",
+      "value": "sad",
+      "duration": 0.4
+    }
+  ]
+}

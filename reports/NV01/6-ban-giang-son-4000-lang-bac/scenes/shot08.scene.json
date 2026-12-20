@@ -1,0 +1,102 @@
+{
+  "$schema": "../../../../schemas/scene.schema.json",
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 6,
+  "background": "#0C0F12",
+  "characters": {
+    "pip": "../characters/pip.toon.json"
+  },
+  "world": {
+    "gravity": [
+      0,
+      2200
+    ],
+    "ground": 1400,
+    "walls": true
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "parallax": 0.35,
+      "z": -100,
+      "art": "<defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#141A20\"/><stop offset=\"0.55\" stop-color=\"#232B33\"/><stop offset=\"1\" stop-color=\"#0C0F12\"/></linearGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\"><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0.55\"/></radialGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#F5E9C8\" stop-opacity=\"0.9\"/><stop offset=\"1\" stop-color=\"#F5E9C8\" stop-opacity=\"0\"/></radialGradient></defs><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#bg)\"/><g transform=\"translate(610 1420) scale(2.35)\" fill=\"#0A0E12\"><circle cx=\"0\" cy=\"-360\" r=\"82\"/><path d=\"M-95 -430 q95-70 190 0 l-16 42 h-158Z\"/><rect x=\"-150\" y=\"-492\" width=\"62\" height=\"95\" rx=\"24\" transform=\"rotate(-16 -119 -445)\"/><rect x=\"88\" y=\"-492\" width=\"62\" height=\"95\" rx=\"24\" transform=\"rotate(16 119 -445)\"/><path d=\"M-105 -275 q105-45 210 0 l62 275 h-334Z\"/></g><rect x=\"-400\" y=\"1440\" width=\"1880\" height=\"880\" fill=\"#0A0D10\" fill-opacity=\"0.72\"/><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#vig)\"/>"
+    },
+    {
+      "id": "overlay",
+      "parallax": 0,
+      "z": 100,
+      "art": "<rect x=\"60\" y=\"52\" width=\"960\" height=\"216\" rx=\"10\" fill=\"#0C0F12\" fill-opacity=\"0.78\"/><rect x=\"60\" y=\"52\" width=\"960\" height=\"6\" fill=\"#A63A2E\"/><text x=\"540\" y=\"134\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"50\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">GIẬN RIÊNG VI PHÚC KIÊM</text><text x=\"540\" y=\"202\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"50\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">ĐÃ ĐỦ CHƯA?</text>"
+    }
+  ],
+  "actors": [
+    {
+      "id": "phuckiem",
+      "character": "pip",
+      "x": 360,
+      "y": 1400,
+      "scale": 1.15,
+      "flip": false,
+      "seed": "phuckiem",
+      "palette": {
+        "dress": "#4A3421",
+        "dressShade": "#332416",
+        "skin": "#D9B08C",
+        "skinShade": "#B98F68",
+        "outline": "#211710",
+        "leaf": "#332416",
+        "leafShade": "#211710",
+        "button": "#A98A4A",
+        "shoe": "#211710"
+      }
+    }
+  ],
+  "props": [
+    {
+      "id": "hat",
+      "x": 360,
+      "y": 1000,
+      "z": 30,
+      "art": "<g><path d=\"M-82 28 q82-68 164 0 l-14 34 h-136Z\" fill=\"#141A20\"/><rect x=\"-112\" y=\"-34\" width=\"48\" height=\"76\" rx=\"20\" fill=\"#141A20\" transform=\"rotate(-17 -88 0)\"/><rect x=\"64\" y=\"-34\" width=\"48\" height=\"76\" rx=\"20\" fill=\"#141A20\" transform=\"rotate(17 88 0)\"/><circle cx=\"0\" cy=\"-22\" r=\"14\" fill=\"#C9A84C\"/></g>"
+    }
+  ],
+  "script": [
+    {
+      "at": 0,
+      "actor": "phuckiem",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "action": "camera",
+      "x": 540,
+      "y": 940,
+      "zoom": 1.16,
+      "duration": 0
+    },
+    {
+      "at": 0.12,
+      "action": "camera",
+      "x": 540,
+      "y": 970,
+      "zoom": 1.0,
+      "duration": 5.75,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 0.4,
+      "actor": "phuckiem",
+      "action": "pose",
+      "control": "emotion",
+      "value": "sad",
+      "duration": 0.4
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../../schemas/scene.schema.json",
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 4,
+  "background": "#0C0F12",
+  "characters": {
+    "pip": "../characters/pip.toon.json"
+  },
+  "world": {
+    "gravity": [
+      0,
+      2200
+    ],
+    "ground": 1400,
+    "walls": true
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "parallax": 0.35,
+      "z": -100,
+      "art": "<defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#141A20\"/><stop offset=\"0.55\" stop-color=\"#232B33\"/><stop offset=\"1\" stop-color=\"#0C0F12\"/></linearGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\"><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0.55\"/></radialGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#F5E9C8\" stop-opacity=\"0.9\"/><stop offset=\"1\" stop-color=\"#F5E9C8\" stop-opacity=\"0\"/></radialGradient></defs><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#bg)\"/><path d=\"M-200 1150 L120 520 L360 980 L590 460 L850 980 L1060 600 L1280 1150 L1280 1450 L-200 1450Z\" fill=\"#2E3B42\"/><path d=\"M-200 1280 L220 760 L520 1180 L800 720 L1280 1240 L1280 1450 L-200 1450Z\" fill=\"#1E282E\"/><g fill=\"#D8DEE2\" opacity=\"0.16\"><ellipse cx=\"300\" cy=\"760\" rx=\"340\" ry=\"52\"/><ellipse cx=\"780\" cy=\"900\" rx=\"380\" ry=\"58\"/></g><path d=\"M-100 1080 Q540 1010 1180 1080 L1180 1114 Q540 1044 -100 1114Z\" fill=\"#2C3A30\" stroke=\"#8A7A4A\" stroke-width=\"3\" fill-opacity=\"0.95\" stroke-opacity=\"0.95\"/><path d=\"M-100 1138 Q540 1068 1180 1138 L1180 1172 Q540 1102 -100 1172Z\" fill=\"#3A4A3A\" stroke=\"#8A7A4A\" stroke-width=\"3\" fill-opacity=\"0.95\" stroke-opacity=\"0.95\"/><path d=\"M-100 1196 Q540 1126 1180 1196 L1180 1230 Q540 1160 -100 1230Z\" fill=\"#2C3A30\" stroke=\"#8A7A4A\" stroke-width=\"3\" fill-opacity=\"0.95\" stroke-opacity=\"0.95\"/><path d=\"M-100 1254 Q540 1184 1180 1254 L1180 1288 Q540 1218 -100 1288Z\" fill=\"#3A4A3A\" stroke=\"#8A7A4A\" stroke-width=\"3\" fill-opacity=\"0.95\" stroke-opacity=\"0.95\"/><path d=\"M-100 1312 Q540 1242 1180 1312 L1180 1346 Q540 1276 -100 1346Z\" fill=\"#2C3A30\" stroke=\"#8A7A4A\" stroke-width=\"3\" fill-opacity=\"0.95\" stroke-opacity=\"0.95\"/><path d=\"M-100 1370 Q540 1300 1180 1370 L1180 1404 Q540 1334 -100 1404Z\" fill=\"#3A4A3A\" stroke=\"#8A7A4A\" stroke-width=\"3\" fill-opacity=\"0.95\" stroke-opacity=\"0.95\"/><circle cx=\"850\" cy=\"430\" r=\"70\" fill=\"#D98A4B\" fill-opacity=\"0.8\"/><rect x=\"-400\" y=\"1440\" width=\"1880\" height=\"880\" fill=\"#0A0D10\" fill-opacity=\"0.72\"/><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#vig)\"/>"
+    },
+    {
+      "id": "overlay",
+      "parallax": 0,
+      "z": 100,
+      "art": "<rect x=\"60\" y=\"52\" width=\"960\" height=\"216\" rx=\"10\" fill=\"#0C0F12\" fill-opacity=\"0.78\"/><rect x=\"60\" y=\"52\" width=\"960\" height=\"6\" fill=\"#A63A2E\"/><text x=\"540\" y=\"134\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"50\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">BÁN MỘT DẢI GIANG SƠN</text><text x=\"540\" y=\"202\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"50\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">LẤY 4000 LẠNG BẠC!</text>"
+    }
+  ],
+  "actors": [],
+  "props": [],
+  "script": [
+    {
+      "at": 0,
+      "action": "camera",
+      "x": 540,
+      "y": 820,
+      "zoom": 1.06,
+      "duration": 0
+    },
+    {
+      "at": 0.12,
+      "action": "camera",
+      "x": 540,
+      "y": 980,
+      "zoom": 1.0,
+      "duration": 3.75,
+      "ease": "easeInOut"
+    }
+  ]
+}

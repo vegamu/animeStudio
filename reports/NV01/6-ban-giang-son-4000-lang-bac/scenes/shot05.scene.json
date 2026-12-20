@@ -1,0 +1,147 @@
+{
+  "$schema": "../../../../schemas/scene.schema.json",
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 6,
+  "background": "#0C0F12",
+  "characters": {
+    "pip": "../characters/pip.toon.json"
+  },
+  "world": {
+    "gravity": [
+      0,
+      2200
+    ],
+    "ground": 1400,
+    "walls": true
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "parallax": 0.35,
+      "z": -100,
+      "art": "<defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#141A20\"/><stop offset=\"0.55\" stop-color=\"#232B33\"/><stop offset=\"1\" stop-color=\"#0C0F12\"/></linearGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\"><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0.55\"/></radialGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#F5E9C8\" stop-opacity=\"0.9\"/><stop offset=\"1\" stop-color=\"#F5E9C8\" stop-opacity=\"0\"/></radialGradient></defs><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#bg)\"/><rect x=\"-100\" y=\"300\" width=\"1280\" height=\"1140\" fill=\"#1C130D\"/><rect x=\"90\" y=\"380\" width=\"900\" height=\"900\" fill=\"#2A1C12\"/><g transform=\"translate(540 620) scale(0.9)\"><ellipse cx=\"0\" cy=\"-70\" rx=\"190\" ry=\"190\" fill=\"url(#glow)\"/><path d=\"M0 -150 q42 70 0 118 q-42-48 0-118Z\" fill=\"#F2B84B\"/><path d=\"M0 -105 q20 38 0 66 q-20-28 0-66Z\" fill=\"#F7E3A1\"/><path d=\"M-95 0 q95 42 190 0 l-24 42 h-142Z\" fill=\"#4A3520\"/><rect x=\"-14\" y=\"40\" width=\"28\" height=\"95\" fill=\"#332416\"/><rect x=\"-72\" y=\"132\" width=\"144\" height=\"20\" rx=\"8\" fill=\"#332416\"/></g><rect x=\"-100\" y=\"1220\" width=\"1280\" height=\"220\" fill=\"#241611\"/><g transform=\"translate(540 1330) scale(0.92)\"><ellipse cx=\"0\" cy=\"-210\" rx=\"300\" ry=\"150\" fill=\"url(#glow)\" fill-opacity=\"0.55\"/><path d=\"M-215 -190 L215 -190 L185 -330 L-185 -330Z\" fill=\"#241611\" stroke=\"#0E0906\" stroke-width=\"10\"/><rect x=\"-215\" y=\"-190\" width=\"430\" height=\"190\" rx=\"14\" fill=\"#2B1B12\" stroke=\"#0E0906\" stroke-width=\"10\"/><rect x=\"-215\" y=\"-120\" width=\"430\" height=\"18\" fill=\"#8A6D3B\"/><rect x=\"-34\" y=\"-118\" width=\"68\" height=\"84\" rx=\"10\" fill=\"#A98A4A\" stroke=\"#5E4A20\" stroke-width=\"6\"/><path d=\"M-150 -205 q39-42 78 0 q-12 30-39 30 q-27 0-39-30Z\" fill=\"#DCE6EC\" stroke=\"#7E8FA0\" stroke-width=\"6\"/><path d=\"M-72 -205 q39-42 78 0 q-12 30-39 30 q-27 0-39-30Z\" fill=\"#DCE6EC\" stroke=\"#7E8FA0\" stroke-width=\"6\"/><path d=\"M6 -205 q39-42 78 0 q-12 30-39 30 q-27 0-39-30Z\" fill=\"#DCE6EC\" stroke=\"#7E8FA0\" stroke-width=\"6\"/><path d=\"M84 -205 q39-42 78 0 q-12 30-39 30 q-27 0-39-30Z\" fill=\"#DCE6EC\" stroke=\"#7E8FA0\" stroke-width=\"6\"/></g><rect x=\"-400\" y=\"1440\" width=\"1880\" height=\"880\" fill=\"#0A0D10\" fill-opacity=\"0.72\"/><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#vig)\"/>"
+    },
+    {
+      "id": "overlay",
+      "parallax": 0,
+      "z": 100,
+      "art": "<rect x=\"60\" y=\"52\" width=\"960\" height=\"216\" rx=\"10\" fill=\"#0C0F12\" fill-opacity=\"0.78\"/><rect x=\"60\" y=\"52\" width=\"960\" height=\"6\" fill=\"#A63A2E\"/><text x=\"540\" y=\"168\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"58\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">Vi Thế Hoa → Vi Phúc Kiêm</text>"
+    }
+  ],
+  "actors": [
+    {
+      "id": "thehoa",
+      "character": "pip",
+      "x": 255,
+      "y": 1400,
+      "scale": 1.55,
+      "flip": false,
+      "seed": "thehoa",
+      "palette": {
+        "dress": "#232B33",
+        "dressShade": "#141A20",
+        "skin": "#C9A37E",
+        "skinShade": "#A37F5C",
+        "outline": "#0D1116",
+        "leaf": "#141A20",
+        "leafShade": "#0D1116",
+        "button": "#8A6D3B",
+        "shoe": "#0D1116"
+      }
+    },
+    {
+      "id": "phuckiem",
+      "character": "pip",
+      "x": 835,
+      "y": 1400,
+      "scale": 1.55,
+      "flip": true,
+      "seed": "phuckiem",
+      "palette": {
+        "dress": "#4A3421",
+        "dressShade": "#332416",
+        "skin": "#D9B08C",
+        "skinShade": "#B98F68",
+        "outline": "#211710",
+        "leaf": "#332416",
+        "leafShade": "#211710",
+        "button": "#A98A4A",
+        "shoe": "#211710"
+      }
+    }
+  ],
+  "props": [
+    {
+      "id": "hat1",
+      "x": 255,
+      "y": 875,
+      "z": 30,
+      "art": "<g><path d=\"M-82 28 q82-68 164 0 l-14 34 h-136Z\" fill=\"#141A20\"/><rect x=\"-112\" y=\"-34\" width=\"48\" height=\"76\" rx=\"20\" fill=\"#141A20\" transform=\"rotate(-17 -88 0)\"/><rect x=\"64\" y=\"-34\" width=\"48\" height=\"76\" rx=\"20\" fill=\"#141A20\" transform=\"rotate(17 88 0)\"/><circle cx=\"0\" cy=\"-22\" r=\"14\" fill=\"#C9A84C\"/></g>"
+    },
+    {
+      "id": "hat2",
+      "x": 835,
+      "y": 875,
+      "z": 30,
+      "art": "<g><path d=\"M-82 28 q82-68 164 0 l-14 34 h-136Z\" fill=\"#141A20\"/><rect x=\"-112\" y=\"-34\" width=\"48\" height=\"76\" rx=\"20\" fill=\"#141A20\" transform=\"rotate(-17 -88 0)\"/><rect x=\"64\" y=\"-34\" width=\"48\" height=\"76\" rx=\"20\" fill=\"#141A20\" transform=\"rotate(17 88 0)\"/><circle cx=\"0\" cy=\"-22\" r=\"14\" fill=\"#C9A84C\"/></g>"
+    }
+  ],
+  "script": [
+    {
+      "at": 0,
+      "actor": "thehoa",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "actor": "phuckiem",
+      "action": "play",
+      "clip": "idle",
+      "loop": true,
+      "layer": -1,
+      "fadeIn": 0
+    },
+    {
+      "at": 0,
+      "action": "camera",
+      "x": 540,
+      "y": 960,
+      "zoom": 1.04,
+      "duration": 0
+    },
+    {
+      "at": 0.12,
+      "action": "camera",
+      "x": 540,
+      "y": 960,
+      "zoom": 1.0,
+      "duration": 5.75,
+      "ease": "easeInOut"
+    },
+    {
+      "at": 0.5,
+      "actor": "phuckiem",
+      "action": "pose",
+      "control": "emotion",
+      "value": "surprised",
+      "duration": 0.4
+    },
+    {
+      "at": 0.7,
+      "actor": "thehoa",
+      "action": "play",
+      "clip": "wave",
+      "duration": 2.2,
+      "fadeIn": 0.25,
+      "fadeOut": 0.35
+    }
+  ]
+}

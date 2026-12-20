@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../../schemas/scene.schema.json",
+  "format": "toon-scene",
+  "version": 1,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "duration": 6,
+  "background": "#0C0F12",
+  "characters": {
+    "pip": "../characters/pip.toon.json"
+  },
+  "world": {
+    "gravity": [
+      0,
+      2200
+    ],
+    "ground": 1400,
+    "walls": true
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "parallax": 0.35,
+      "z": -100,
+      "art": "<defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#141A20\"/><stop offset=\"0.55\" stop-color=\"#232B33\"/><stop offset=\"1\" stop-color=\"#0C0F12\"/></linearGradient><radialGradient id=\"vig\" cx=\"0.5\" cy=\"0.45\" r=\"0.85\"><stop offset=\"0.55\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\"0.55\"/></radialGradient><radialGradient id=\"glow\" cx=\"0.5\" cy=\"0.5\" r=\"0.5\"><stop offset=\"0\" stop-color=\"#F5E9C8\" stop-opacity=\"0.9\"/><stop offset=\"1\" stop-color=\"#F5E9C8\" stop-opacity=\"0\"/></radialGradient></defs><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#bg)\"/><g transform=\"translate(540 900) scale(1.02)\"><rect x=\"-420\" y=\"-360\" width=\"840\" height=\"720\" rx=\"10\" fill=\"#DCC9A3\" stroke=\"#7A6440\" stroke-width=\"12\"/><path d=\"M-360 240 C-180 60 -60 160 60 0 C170 -150 260 -60 370 -260\" stroke=\"#5E7A86\" stroke-width=\"20\" fill=\"none\" fill-opacity=\"0.8\" stroke-opacity=\"0.8\"/><path d=\"M-320 150 l52-95 52 95Z\" fill=\"none\" stroke=\"#6B5B3E\" stroke-width=\"7\"/><path d=\"M-215 30 l52-95 52 95Z\" fill=\"none\" stroke=\"#6B5B3E\" stroke-width=\"7\"/><path d=\"M-110 -90 l52-95 52 95Z\" fill=\"none\" stroke=\"#6B5B3E\" stroke-width=\"7\"/><path d=\"M-5 150 l52-95 52 95Z\" fill=\"none\" stroke=\"#6B5B3E\" stroke-width=\"7\"/><path d=\"M100 30 l52-95 52 95Z\" fill=\"none\" stroke=\"#6B5B3E\" stroke-width=\"7\"/><path d=\"M205 -90 l52-95 52 95Z\" fill=\"none\" stroke=\"#6B5B3E\" stroke-width=\"7\"/><path d=\"M310 150 l52-95 52 95Z\" fill=\"none\" stroke=\"#6B5B3E\" stroke-width=\"7\"/><circle cx=\"90\" cy=\"-60\" r=\"128\" fill=\"none\" stroke=\"#A63A2E\" stroke-width=\"17\"/><circle cx=\"90\" cy=\"-60\" r=\"12\" fill=\"#A63A2E\"/><text x=\"90\" y=\"118\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"46\" font-weight=\"900\" fill=\"#7A241B\" text-anchor=\"middle\" letter-spacing=\"1\">NA OA</text></g><rect x=\"-400\" y=\"1440\" width=\"1880\" height=\"880\" fill=\"#0A0D10\" fill-opacity=\"0.72\"/><rect x=\"-400\" y=\"-400\" width=\"1880\" height=\"2720\" fill=\"url(#vig)\"/>"
+    },
+    {
+      "id": "overlay",
+      "parallax": 0,
+      "z": 100,
+      "art": "<rect x=\"60\" y=\"52\" width=\"960\" height=\"216\" rx=\"10\" fill=\"#0C0F12\" fill-opacity=\"0.78\"/><rect x=\"60\" y=\"52\" width=\"960\" height=\"6\" fill=\"#A63A2E\"/><text x=\"540\" y=\"168\" font-family=\"Noto Serif, DejaVu Serif, serif\" font-size=\"58\" font-weight=\"800\" fill=\"#EDE6D6\" text-anchor=\"middle\" letter-spacing=\"1\">Đất Na Oa (Lạng Sơn)</text>"
+    }
+  ],
+  "actors": [],
+  "props": [],
+  "script": [
+    {
+      "at": 0,
+      "action": "camera",
+      "x": 540,
+      "y": 960,
+      "zoom": 1.0,
+      "duration": 0
+    },
+    {
+      "at": 0.12,
+      "action": "camera",
+      "x": 600,
+      "y": 900,
+      "zoom": 1.16,
+      "duration": 5.75,
+      "ease": "easeInOut"
+    }
+  ]
+}
