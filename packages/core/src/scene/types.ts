@@ -4,7 +4,8 @@ import type { ClipSpace, CompositeBlend, ItemFilter, ScrollKey } from "../anime"
 import type { AudioClip } from "../audio";
 import type { CameraBounds, CameraPunch, CameraSegment } from "../camera";
 import type { LyingPose } from "../fall";
-import type { ActorDef, LayerDef, LightingDef, LipsyncDoc, MouthCue, PropDef, SceneDoc, ToonDoc } from "../format/schema";
+import type { ActorDef, LayerDef, LightingDef, LipsyncDoc, MouthCue, PropDef, SceneDoc, SvgActorDef, ToonDoc } from "../format/schema";
+import type { SvgCatalog } from "../svgCharacter";
 import type { FxLayer, FxType } from "../fx";
 import type { Track } from "../keyframes";
 import type { Vec2 } from "../math";
@@ -169,6 +170,18 @@ export interface CompiledStretch {
   anchor: string;
 }
 
+/** A svg-nhan-vat character: the clip SVG source plus its resolved anchor/ground. */
+export interface CompiledSvgActor {
+  id: string;
+  def: SvgActorDef;
+  svg: string;
+  anchorX: number;
+  groundY: number;
+  props: { def: NonNullable<SvgActorDef["props"]>[number]; svg: string; grip: [number, number] }[];
+  /** Baked markup cache by quantized clip time. */
+  cache: Map<string, { markup: string; sockets: Record<string, [number, number]> }>;
+}
+
 export interface CompiledProp {
   id: string;
   def: PropDef;
@@ -261,6 +274,7 @@ export interface CompiledScene {
   defs: string;
   layers: CompiledLayer[];
   actors: CompiledActor[];
+  svgActors: CompiledSvgActor[];
   props: CompiledProp[];
   camera: Partial<Record<CameraChannel, Track>>;
   shakes: Shake[];
@@ -305,4 +319,8 @@ export interface SceneAssets {
   characters: Record<string, ToonDoc>;
   /** Lip sync cue documents by the ids used in `scene.lipsync`. */
   lipsync?: Record<string, LipsyncDoc | MouthCue[]>;
+  /** svg-nhan-vat SVG sources by the ids used in `scene.svgAssets`. */
+  svgAssets?: Record<string, string>;
+  /** The parsed svg-nhan-vat danh-muc.json, when `scene.svgCatalog` is set. */
+  svgCatalog?: SvgCatalog;
 }

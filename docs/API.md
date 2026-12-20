@@ -451,6 +451,21 @@ the file: a `sound`'s `from`), `maxDuration` (the stop), `loop`, `fadeIn`, `fade
 |---|---|
 | `sanitizeSvg(markup)` | Strips what could run code or load from outside out of SVG markup from documents, which frameToSVG output (and the React / Remotion packages, through `dangerouslySetInnerHTML`) puts in the DOM: `<script>`, `<foreignObject>`, `<iframe>`, `<object>`, `<embed>`, `<meta>`, `<link>`, `<base>` (with their content; `svg:`-prefixed and any case too), every `on*` attribute, `href` / `xlink:href` / `src` values other than a local `#id` or an embedded `data:image/…` (character references and blanks decoded first: `&#106;avascript:` is caught), any attribute whose value is a `javascript:` / `vbscript:` URL, and the values of a `<set>` / `<animate>` animating a link. Everything else is kept byte for byte (a tag is rewritten only when something is removed from it): filters, gradients, `clipPath`, `<use href="#…">`, text, `<style>`. Idempotent. Applied by `compileRig` to every part's art, switch variants and `defs` (after the palette, whose values are document text too), by `compileScene` to layer and prop art and generated effect markup, and by `importSvg` to the imported drawing |
 
+### svg-nhan-vat characters — `svgCharacter.ts`
+
+Scenes embed characters from the svg-nhan-vat reference library directly: `svgAssets`
+(id → clip/prop/effect `.svg`), `svgCatalog` (the library's `danh-muc.json`) and
+`svgActors` (`SvgActorSchema` / `SvgActorDef`: `clip`, `profile`, `appearance`,
+`face` faceControls, `props` with `state` and a hand socket, placement anchored by
+the clip's catalog `anchorX`/`groundY`).
+
+| Function | Description |
+|---|---|
+| `bakeSvgMarkup(svg, options)` | Bakes one library SVG at clip time `options.time` into static markup: selects appearance/face (or a prop's `state`) through the root `data-*` attributes, resolves the library's CSS variables, drops hidden variants, samples CSS keyframe transforms deterministically, and reports hand socket positions. Options: `profile`, `catalog`, `appearance`, `face`, `state`, `namespace` |
+| `LANG_HA_PROFILES` | Built-in làng Hạ profiles (`ti`, `ba-ca`, `ong-do`, `bac-mo`, `dan-lang`) |
+| `resolveSvgProfile(profile, catalog?)` | Resolves a profile id (làng Hạ first, then the catalog) or an inline profile object to appearance + face; throws on an unknown id |
+| `parseSvgTransform(text)` | Parses an SVG/CSS transform list into components plus its matrix (used by the bake) |
+
 ### Anime timing and compositing — `anime.ts`
 
 Building blocks of the afterimages, impact frames, stretch, scrolling and tiled layers and the

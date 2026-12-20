@@ -31,5 +31,6 @@ export * from "./check";
 export * from "./sheet";
 export * from "./preview";
 export * from "./sanitize";
+export * from "./svgCharacter";
 export * from "./bounds";
 export * from "./anime";

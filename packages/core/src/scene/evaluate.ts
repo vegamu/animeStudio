@@ -11,6 +11,7 @@ import { nodeToString, readableNodes, renderCharacter, type RenderFrame, type Re
 import { namespaceIds } from "../rig";
 import { sanitizeSvg } from "../sanitize";
 import { particleNodes } from "../sceneParticles";
+import { bakeSvgMarkup } from "../svgCharacter";
 import { transitionCoverage, transitionMarkup } from "../transitions";
 import { actorPose } from "./actorPose";
 import { cameraAt, viewMatrix } from "./camera";
@@ -211,6 +212,41 @@ export function evaluateScene(scene: CompiledScene, t: number): RenderFrame {
       const shade = shadingMarkup(lit, key, actor.id, art, apply(m0, local), Math.hypot(m0[0], m0[1]), scene.width, scene.height, box);
       const markup = shade && boiled ? namespaceIds(boiled.def, `shade-${actor.id}`) + shade : shade;
       if (markup) items.push({ z, order: order++, node: { kind: "markup", key: `shade-${actor.id}`, markup: p.opacity < 1 ? `<g opacity="${p.opacity}">${markup}</g>` : markup } });
+    }
+  }
+
+  // svg-nhan-vat characters: the clip SVG baked at scene time, anchored by its ground point.
+  for (const actor of scene.svgActors) {
+    const def = actor.def;
+    const clipTime = Math.max(0, (t - (def.start ?? 0)) * (def.rate ?? 1) + (def.offset ?? 0));
+    const key = `${Math.round(clipTime * scene.fps)}`;
+    let baked = actor.cache.get(key);
+    if (!baked) {
+      baked = bakeSvgMarkup(actor.svg, { time: clipTime, profile: def.profile, appearance: def.appearance, face: def.face, namespace: actor.id });
+      if (actor.cache.size > 600) actor.cache.clear();
+      actor.cache.set(key, baked);
+    }
+    const scale = typeof def.scale === "number" ? def.scale : 1;
+    const flip = def.flip ? -1 : 1;
+    const view = viewMatrix(scene, cam, def.parallax ?? 1);
+    const place: Mat = [flip * scale, 0, 0, scale, def.x ?? 0, def.y ?? 0];
+    const anchor: Mat = [1, 0, 0, 1, -actor.anchorX, -actor.groundY];
+    const m = multiply(view, multiply(place, anchor));
+    const z = def.z ?? 0;
+    items.push({ z, order: order++, node: { kind: "markup", key: `svg-actor-${actor.id}`, transform: m, opacity: def.opacity !== undefined && def.opacity < 1 ? def.opacity : undefined, markup: baked.markup } });
+    for (const prop of actor.props) {
+      const propBaked = bakeSvgMarkup(prop.svg, { time: clipTime, state: prop.def.state, namespace: `${actor.id}-${prop.def.asset}` });
+      const ps = prop.def.scale ?? 1;
+      let pm: Mat;
+      const socket = prop.def.hand ? baked.sockets[prop.def.hand] : undefined;
+      if (socket) {
+        // Grip on the hand socket, in actor space (the flip mirrors the prop with the actor).
+        const local: Mat = [ps, 0, 0, ps, socket[0] - prop.grip[0] * ps, socket[1] - prop.grip[1] * ps];
+        pm = multiply(m, local);
+      } else {
+        pm = multiply(view, [ps, 0, 0, ps, (prop.def.x ?? def.x ?? 0) - prop.grip[0] * ps, (prop.def.y ?? def.y ?? 0) - prop.grip[1] * ps]);
+      }
+      items.push({ z: z + (prop.def.z ?? 0.01), order: order++, node: { kind: "markup", key: `svg-prop-${actor.id}-${prop.def.asset}`, transform: pm, markup: propBaked.markup } });
     }
   }
 

@@ -723,6 +723,58 @@ export const PropSchema = z.strictObject({
   ...Placement,
 });
 
+const SvgAppearanceSchema = z.strictObject({
+  hair: z.string().optional().describe("svg-nhan-vat hair id (none, short, tuft, bob, long, ponytail, chuy-ke, long-male)"),
+  hat: z.string().optional().describe("svg-nhan-vat hat id (none, beanie, helmet, thien-binh-ly, phoc-dau, quan-den, tram-vang)"),
+  beard: z.string().optional().describe("svg-nhan-vat beard id (none, moustache, goatee, moustache-up, long-beard)"),
+  outfit: z.string().optional().describe("svg-nhan-vat outfit id (none, casual, uniform, blouse, dress, sam-tu-dien, giao-linh, long-bao-vang, sam-vua, thien-loi, long-bao-ly)"),
+  colors: z.strictObject({
+    hair: z.string().optional(), beard: z.string().optional(), shirt: z.string().optional(),
+    pants: z.string().optional(), shoes: z.string().optional(), hat: z.string().optional(),
+  }).optional(),
+});
+
+const SvgFaceSchema = z.strictObject({
+  expression: z.enum(["auto", "binh-thuong", "vui-ve", "hanh-phuc", "buon", "tuc-gian", "ngac-nhien", "so-hai", "vo-cam", "mat-hip"]).optional(),
+  mouth: z.enum(["auto", "closed", "small", "open", "round"]).optional(),
+  blink: z.enum(["open", "auto", "closed", "wink-left", "wink-right"]).optional(),
+  complexion: z.enum(["normal", "pale"]).optional(),
+});
+
+const SvgProfileSchema = z.union([
+  z.string().describe("Profile id: a làng Hạ profile (ti, ba-ca, ong-do, bac-mo, dan-lang) or one from the svg catalog (danh-muc.json)"),
+  z.strictObject({ appearance: SvgAppearanceSchema.optional(), ...SvgFaceSchema.shape }),
+]);
+
+/**
+ * A character rendered directly from the svg-nhan-vat reference library: `clip` is an
+ * asset id from `svgAssets` (the clip's own animated SVG), baked deterministically at
+ * scene time with its appearance and face — not a rig substitute.
+ */
+export const SvgActorSchema = z.strictObject({
+  id: z.string(),
+  clip: z.string().describe("Asset id from `svgAssets`: the clip SVG (e.g. dong-dung-tho-idle)"),
+  profile: SvgProfileSchema.optional(),
+  appearance: SvgAppearanceSchema.optional().describe("Overrides the profile's appearance"),
+  face: SvgFaceSchema.optional().describe("faceControls; overrides the profile's face"),
+  start: z.number().min(0).optional().describe("Scene time the clip starts (default 0)"),
+  offset: z.number().optional().describe("Seconds into the clip at `start` (default 0)"),
+  rate: z.number().positive().optional().describe("Clip speed multiplier (default 1)"),
+  flip: z.boolean().optional().describe("Mirror horizontally (the library faces right by default)"),
+  anchorX: z.number().optional().describe("Clip anchor x in SVG units (default: catalog anchorX, else 160)"),
+  groundY: z.number().optional().describe("Clip ground y in SVG units (default: catalog groundY, else 354.38)"),
+  props: z.array(z.strictObject({
+    asset: z.string().describe("Asset id from `svgAssets`: the prop/effect SVG"),
+    state: z.string().optional().describe("Prop state (data-prop-state), e.g. chuong-nghi-le: idle|ring"),
+    hand: z.string().optional().describe("Socket to attach the prop's grip to (hand-left, hand-right, hand-near, hand-far); without it the prop is placed at x/y in scene space"),
+    grip: Vec2Schema.optional().describe("Grip point in the prop SVG (default: catalog grip)"),
+    x: z.number().optional(), y: z.number().optional(),
+    scale: z.number().positive().optional(), angle: z.number().optional(),
+    z: z.number().optional().describe("Depth offset from the actor (default just in front)"),
+  })).optional(),
+  ...Placement,
+});
+
 export const MouthCueSchema = z.strictObject({
   start: z.number(),
   end: z.number(),
@@ -1222,8 +1274,11 @@ export const SceneSchema = z.strictObject({
     .optional(),
   lighting: LightingSchema.optional(),
   animation: AnimationSchema.optional(),
+  svgAssets: z.record(z.string(), z.string()).optional().describe("svg-nhan-vat asset id → path/URL of the clip/prop/effect .svg"),
+  svgCatalog: z.string().optional().describe("Path/URL of the svg-nhan-vat danh-muc.json (clip durations, anchors, grips, profiles)"),
   layers: z.array(LayerSchema).optional(),
   actors: z.array(ActorSchema).optional(),
+  svgActors: z.array(SvgActorSchema).optional(),
   props: z.array(PropSchema).optional(),
   tracks: TracksSchema.optional(),
   script: z.array(ActionSchema).optional(),
@@ -1301,6 +1356,7 @@ export type LightDef = z.infer<typeof LightSchema>;
 export type LightingDef = z.infer<typeof LightingSchema>;
 export type ActorDef = z.infer<typeof ActorSchema>;
 export type PropDef = z.infer<typeof PropSchema>;
+export type SvgActorDef = z.infer<typeof SvgActorSchema>;
 export type MouthCue = z.infer<typeof MouthCueSchema>;
 export type LipsyncDoc = z.infer<typeof LipsyncSchema>;
 export type ActionDef = z.infer<typeof ActionSchema>;

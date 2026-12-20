@@ -434,6 +434,27 @@ export function compileScene(doc: SceneDoc, assets: SceneAssets): CompiledScene 
       actors.map((a) => a.rig.defs).join(""),
     layers,
     actors,
+    svgActors: (doc.svgActors ?? []).map((def, i) => {
+      const path = `svgActors[${i}] (${def.id})`;
+      const svg = assets.svgAssets?.[def.clip];
+      if (!doc.svgAssets?.[def.clip]) throw new SceneError(`svg asset "${def.clip}" is not declared in "svgAssets"`, path);
+      if (!svg) throw new SceneError(`svg asset "${def.clip}" was not provided`, path);
+      const entry = assets.svgCatalog?.clips?.[def.clip];
+      return {
+        id: def.id,
+        def,
+        svg,
+        anchorX: def.anchorX ?? entry?.anchorX ?? 160,
+        groundY: def.groundY ?? entry?.groundY ?? 354.38,
+        cache: new Map(),
+        props: (def.props ?? []).map((p) => {
+          const propSvg = assets.svgAssets?.[p.asset];
+          if (!propSvg) throw new SceneError(`svg asset "${p.asset}" was not provided`, path);
+          const propEntry = assets.svgCatalog?.props?.[p.asset] ?? assets.svgCatalog?.effects?.[p.asset];
+          return { def: p, svg: propSvg, grip: p.grip ?? propEntry?.grip ?? [0, 0] as [number, number] };
+        }),
+      };
+    }),
     props,
     camera,
     shakes,

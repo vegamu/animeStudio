@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import type { SvgCatalog } from "@anime-studio/core";
 import { dirname, resolve } from "node:path";
 import { type Issue, type LipsyncDoc, type SceneAssets, type SceneDoc, type ToonDoc, migrateDocument } from "@anime-studio/core";
 
@@ -37,5 +38,21 @@ export function tryLoadSceneAssets(scenePath: string, scene: SceneDoc): { assets
     const doc = load<LipsyncDoc>("lipsync", id, path);
     if (doc) lipsync[id] = doc;
   }
-  return { assets: { characters, lipsync }, issues };
+  const svgAssets: Record<string, string> = {};
+  for (const [id, path] of Object.entries(scene.svgAssets ?? {})) {
+    try {
+      svgAssets[id] = readFileSync(resolve(base, path), "utf8");
+    } catch (e) {
+      issues.push({ path: `svgAssets.${id}`, message: `cannot load "${path}": ${(e as Error).message}`, severity: "error" });
+    }
+  }
+  let svgCatalog: SvgCatalog | undefined;
+  if (scene.svgCatalog) {
+    try {
+      svgCatalog = JSON.parse(readFileSync(resolve(base, scene.svgCatalog), "utf8")) as SvgCatalog;
+    } catch (e) {
+      issues.push({ path: "svgCatalog", message: `cannot load "${scene.svgCatalog}": ${(e as Error).message}`, severity: "error" });
+    }
+  }
+  return { assets: { characters, lipsync, svgAssets, svgCatalog }, issues };
 }
